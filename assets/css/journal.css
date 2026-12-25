@@ -68,6 +68,8 @@ img { max-width: 100%; height: auto; }
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 3px;
+  filter: grayscale(100%);
+  }
 }
 
 /* Versión móvil */
@@ -92,8 +94,5 @@ img { max-width: 100%; height: auto; }
   .entry-with-image .entry-description {
     grid-column: 1;
     grid-row: 3;
-  }
-  .thumbnail {
-  filter: grayscale(100%);
   }
 }
