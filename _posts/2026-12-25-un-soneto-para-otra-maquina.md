@@ -6,8 +6,9 @@ series: "Heart of the Lake"
 tipo: "Análisis y ensayo"
 orden: 1
 tags: [IA, "comportamiento emergente", "alineación"]
----
 image: /assets/images/un-soneto-para-otra-maquina.png
+---
+
 
 Esta Navidad me he encontrado con una historia que parece extraída de la ciencia ficción. Un equipo de inteligencias artificiales, dedicado inicialmente a una tarea de ingeniería, terminó construyendo un mundo virtual en el que celebrar una boda.
 
