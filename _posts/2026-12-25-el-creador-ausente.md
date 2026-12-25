@@ -1,11 +1,12 @@
 ---
-title: "The Absent Creator: el tiempo del creador"
+title: "El Creador Ausente: el tiempo del creador"
 description: "Realidades anidadas, escalas temporales y responsabilidad moral: una historia hipotética sobre el interruptor."
 date: 2026-12-25 12:00:00 +0100
 series: "Heart of the Lake"
 tipo: "Experimento mental"
 orden: 4
 tags: [tiempo, simulación, ética, conciencia]
+image: /assets/images/el-creador-ausente.png
 ---
 Un ingeniero pone en marcha un experimento, sale a comer y vuelve unas horas después. Dentro del entorno imaginado, entretanto, han transcurrido millones de años.
 
