@@ -4,7 +4,7 @@ description: "¿Cuándo la exploración creativa de un sistema multiagente deja 
 date: 2026-12-25 21:54:00 +0100
 series: "Heart of the Lake"
 tipo: "Análisis y ensayo"
-orden: 5
+orden: 2
 tags: [IA, alineación, comportamiento emergente, autonomía]
 image: /assets/images/un-soneto-para-otra-maquina.png
 ---
