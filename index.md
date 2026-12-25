@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: "Ética, IA y Sociedad"
