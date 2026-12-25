@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/journal.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="{{ '/' | relative_url }}">JOURNAL<span>.</span></a>
+    <a class="lab" href="https://evanavas.dev/">EVANAVAS.DEV</a>
+  </header>
+  <main id="contenido">{{ content }}</main>
+  <footer>EVANAVAS.DEV — Creative Data &amp; AI Lab</footer>
+</body>
+</html>

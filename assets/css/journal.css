@@ -1,0 +1,39 @@
+:root {
+  color-scheme: dark;
+  --bg: #141414;
+  --text: #e8e5df;
+  --muted: #aaa7a0;
+  --line: #383735;
+  --accent: #d3a28c;
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 760px; padding: 0 24px; background: var(--bg); color: var(--text); font: 18px/1.75 Georgia, "Times New Roman", serif; overflow-wrap: break-word; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.masthead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 26px 0 16px; border-bottom: 1px solid var(--line); font-family: system-ui, sans-serif; }
+.brand { color: var(--text); font-size: 1.15rem; font-weight: 750; letter-spacing: -.05em; text-decoration: none; }
+.brand span { color: var(--accent); }
+.lab, .meta, footer { font: .75rem/1.55 system-ui, sans-serif; letter-spacing: .06em; color: var(--muted); }
+.lab { text-decoration: none; }
+main { padding: 36px 0 48px; }
+h1, h2, h3 { line-height: 1.18; font-weight: 500; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: .25em 0; letter-spacing: -.035em; }
+h2 { font-size: 1.6rem; margin-top: 2em; }
+h3 { font-size: 1.2rem; }
+.deck { color: var(--muted); font-size: 1.2rem; line-height: 1.5; margin: 0 0 2em; }
+article p, article li { max-width: 68ch; }
+blockquote { border-left: 2px solid var(--accent); padding-left: 1rem; margin: 1.5rem 0; font-style: italic; }
+hr, footer { border: 0; border-top: 1px solid var(--line); }
+footer { padding: 20px 0 32px; }
+.entry { padding: 1.35rem 0; border-top: 1px solid var(--line); }
+.entry h3 { margin: .3em 0; font-size: 1.4rem; }
+.entry h3 a { color: var(--text); text-decoration: none; }
+.entry h3 a:hover { text-decoration: underline; }
+.entry p { margin: .5em 0; }
+.back { margin-top: 3rem; }
+img { max-width: 100%; height: auto; }
+@media print {
+  :root { color-scheme: light; --bg: #fff; --text: #111; --muted: #555; --line: #ddd; --accent: #6a3a29; }
+  body { max-width: none; font-size: 12pt; }
+  .back { display: none; }
+}

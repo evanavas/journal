@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article>
+  <header class="article-header">
+    <p class="meta">{{ page.series | escape }} · {{ page.date | date: "%d/%m/%Y" }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="deck">{{ page.description | escape }}</p>{% endif %}
+  </header>
+  {{ content }}
+  <p class="back"><a href="{{ '/' | relative_url }}">← Todas las entradas</a></p>
+</article>

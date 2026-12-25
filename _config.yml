@@ -1,0 +1,16 @@
+title: JOURNAL
+description: "Ética, inteligencia artificial y sociedad"
+lang: es
+timezone: Europe/Madrid
+baseurl: "/journal"
+markdown: kramdown
+permalink: /articulos/:title/
+exclude:
+  - README.md
+  - notas-locales
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
