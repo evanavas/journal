@@ -76,7 +76,7 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 700px) {
 
   .entry-with-image {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
   }
 
@@ -88,6 +88,8 @@ img { max-width: 100%; height: auto; }
   .entry-with-image .entry-image {
     grid-column: 1;
     grid-row: 2;
+    width: 100%;
+    display: block;
   }
 
   .entry-with-image .entry-description {
@@ -95,3 +97,5 @@ img { max-width: 100%; height: auto; }
     grid-row: 3;
   }
 }
+
+ 
