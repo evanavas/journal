@@ -5,7 +5,7 @@ title: "Ética, IA y Sociedad"
 
 # Ética, IA y Sociedad
 
-Un espacio personal de reflexión sobre la inteligencia artificial, la filosofía, la ética y la sociedad. Ensayos, experimentos mentales y conexiones con la ciencia ficción para explorar nuestra relación con la tecnología y comprender qué significa ser humano.
+Investigación documental, análisis técnico y ensayos sobre inteligencia artificial, filosofía, ética y sociedad. A través de estudios de caso y conexiones con la ciencia, la tecnología, la literatura y la ciencia ficción, exploramos la alineación de la IA, la autonomía y la conciencia para comprender nuestra relación con la tecnología y la condición humana.
 
 {% assign entradas = site.posts | sort: "orden" %}
 {% for post in entradas %}
