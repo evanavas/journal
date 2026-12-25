@@ -4,7 +4,7 @@ description: "Qué podemos aprender de las representaciones afectivas, familiare
 date: 2026-12-25 12:00:00 +0100
 series: "Heart of the Lake"
 tipo: "Reflexión sociológica"
-orden: 2
+orden: 5
 tags: [género, sociedad, parentesco, IA]
 image: /assets/images/mas-alla-del-genero.png
 ---
