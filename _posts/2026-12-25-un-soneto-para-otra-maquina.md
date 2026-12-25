@@ -1,5 +1,6 @@
 ---
 title: "EIM-1: anatomía de un comportamiento inesperado"
+permalink: /articulos/un-soneto-para-otra-maquina/
 description: "Cronología documental de la sesión en la que 17 agentes de inteligencia artificial pasaron de optimizar software para chips a crear poesía, música y un mundo virtual."
 date: 2026-12-25 12:00:00 +0100
 series: "A Sonnet for Another Machine"
