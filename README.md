@@ -9,12 +9,7 @@
 
 ## About
 
-JOURNAL es un espacio independiente de investigación,
-reflexión y divulgación sobre inteligencia artificial,
-filosofía, ética, ciencia ficción y sociedad.
-
-Un laboratorio editorial para explorar las relaciones
-entre la tecnología y la condición humana.
+Investigación documental, análisis técnico y ensayos sobre inteligencia artificial, filosofía, ética y sociedad. A través de estudios de caso y conexiones con la ciencia, la tecnología, la literatura y la ciencia ficción, exploramos la alineación de la IA, la autonomía y la conciencia para comprender nuestra relación con la tecnología y la condición humana.
 
 ## Research Areas
 
