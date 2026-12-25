@@ -71,4 +71,4 @@ Esto deja abiertas tres preguntas necesarias para futuros diseños de sistemas a
 ## Fuentes
 
 - [OpenAI, *A sonnet for another machine: a report of surprising agent behavior in EIM-1* (23/12/2026)](https://openai.com/index/surprising-agent-behavior-in-eim1/).
-- Síntesis analítica elaborada a partir del documento de estudio *Alineación de IA y el Fenómeno de Desviación de Metas a tr
+
