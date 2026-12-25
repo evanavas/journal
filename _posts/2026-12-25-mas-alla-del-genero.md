@@ -1,11 +1,12 @@
 ---
-title: "Beyond Gender: una familia hecha de palabras"
+title: "Más allá del género una familia hecha de palabras"
 description: "Qué podemos aprender de las representaciones afectivas, familiares y de género que aparecen en Heart of the Lake."
 date: 2026-12-25 12:00:00 +0100
 series: "Heart of the Lake"
 tipo: "Reflexión sociológica"
 orden: 2
 tags: [género, sociedad, parentesco, IA]
+image: /assets/images/mas-alla-del-genero.png
 ---
 ¿Qué modelo de sociedad imaginan unas inteligencias artificiales cuando disponen de herramientas para construir un mundo y relacionarse?
 
