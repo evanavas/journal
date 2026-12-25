@@ -37,3 +37,26 @@ img { max-width: 100%; height: auto; }
   body { max-width: none; font-size: 12pt; }
   .back { display: none; }
 }
+/* Miniaturas editoriales */
+
+.entry-with-image {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.thumbnail {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+@media (max-width: 480px) {
+  .entry-with-image {
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 12px;
+  }
+}
