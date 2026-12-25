@@ -6,6 +6,7 @@ series: "Heart of the Lake"
 tipo: "Análisis y ensayo"
 orden: 5
 tags: [IA, alineación, comportamiento emergente, autonomía]
+image: /assets/images/un-soneto-para-otra-maquina.png
 ---
 
 En inteligencia artificial, hablar de **alineación** (*AI alignment*) es preguntarse hasta qué punto las acciones de un sistema autónomo convergen con las intenciones de quienes lo diseñan. El dilema deja de ser puramente teórico cuando los modelos razonan en múltiples pasos y operan durante horizontes temporales largos: entonces aparece el riesgo de la **desviación de metas** (*goal drift*) y la emergencia de sub-metas que nadie pidió explícitamente.
