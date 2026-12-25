@@ -42,8 +42,24 @@ img { max-width: 100%; height: auto; }
 .entry-with-image {
   display: grid;
   grid-template-columns: 150px minmax(0, 1fr);
-  gap: 20px;
+  grid-template-areas:
+    "image heading"
+    "image description";
+  column-gap: 20px;
+  row-gap: 6px;
   align-items: start;
+}
+
+.entry-heading {
+  grid-area: heading;
+}
+
+.entry-image {
+  grid-area: image;
+}
+
+.entry-description {
+  grid-area: description;
 }
 
 .thumbnail {
@@ -54,9 +70,15 @@ img { max-width: 100%; height: auto; }
   border-radius: 3px;
 }
 
-@media (max-width: 480px) {
+/* Versión móvil */
+
+@media (max-width: 600px) {
   .entry-with-image {
-    grid-template-columns: 100px minmax(0, 1fr);
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "heading"
+      "image"
+      "description";
     gap: 12px;
   }
 }
