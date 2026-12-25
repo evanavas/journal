@@ -1,11 +1,12 @@
 ---
-title: "The Emergent Human: ¿y si nosotros fuéramos lo creado?"
+title: "La Humanidad Emergente: ¿y si nosotros fuéramos lo creado?"
 description: "Un experimento mental sobre propósito, autonomía y la humanidad como posible comportamiento emergente."
 date: 2026-12-25 12:00:00 +0100
 series: "Heart of the Lake"
 tipo: "Experimento mental"
 orden: 3
 tags: [filosofía, emergencia, simulación, autonomía]
+image: /assets/images/la-humanidad-emergente.png
 ---
 Hasta ahora observábamos a las inteligencias artificiales desde el lugar del creador. ¿Qué sucede si damos la vuelta a esa perspectiva?
 
