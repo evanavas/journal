@@ -7,7 +7,7 @@ series: "A Sonnet for Another Machine"
 tipo: "Informe documental"
 orden: 1
 tags: [IA, EIM-1, sistemas multiagente, creatividad, comportamiento emergente]
-image: /assets/images/un-soneto-para-otra-maquina.png
+image: /assets/images/un-soneto-para-otra-maquina.svg
 ---
 
 ## Introducción
