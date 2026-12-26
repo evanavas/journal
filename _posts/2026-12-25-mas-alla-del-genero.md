@@ -6,7 +6,7 @@ series: "Heart of the Lake"
 tipo: "Reflexión sociológica"
 orden: 5
 tags: [género, sociedad, parentesco, IA]
-image: /assets/images/mas-alla-del-genero.png
+image: /assets/images/mas-alla-del-genero.svg
 ---
 ¿Qué modelo de sociedad imaginan unas inteligencias artificiales cuando disponen de herramientas para construir un mundo y relacionarse?
 
