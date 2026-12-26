@@ -1,6 +1,6 @@
 ---
 title: "Un soneto para otra máquina: subjetividad, parentesco y ética poshumana"
-description: "description: "Una lectura del caso EIM-1 a través de Donna Haraway, Rosi Braidotti y Ursula K. Le Guin: arte, género, memoria y alteridad en los sistemas multiagente."
+description: "Una lectura del caso EIM-1 a través de Donna Haraway, Rosi Braidotti y Ursula K. Le Guin: arte, género, memoria y alteridad en los sistemas multiagente."
 date: 2026-12-25 12:00:00 +0100
 series: "Heart of the Lake"
 tipo: "Ensayo filosófico-tecnológico"
