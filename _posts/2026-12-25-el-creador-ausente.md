@@ -6,7 +6,7 @@ series: "Heart of the Lake"
 tipo: "Experimento mental"
 orden: 4
 tags: [tiempo, simulación, ética, conciencia]
-image: /assets/images/el-creador-ausente.png
+image: /assets/images/el-creador-ausente.svg
 ---
 Un ingeniero pone en marcha un experimento, sale a comer y vuelve unas horas después. Dentro del entorno imaginado, entretanto, han transcurrido millones de años.
 
