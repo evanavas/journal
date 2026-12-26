@@ -12,15 +12,16 @@ Investigación documental, análisis técnico y ensayos sobre inteligencia artif
 <div class="entry{% if post.image %} entry-with-image{% endif %}">
 
   <div class="entry-heading">
-    <div class="meta">{{ post.date | date: "%d/%m/%Y" }} · {{ post.tipo | escape }}</div>
+    <div class="meta">{{ post.tipo | escape }}, {{ post.date | date: "%d/%m/%Y" }}</div>
     <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
   </div>
 
   {% if post.image %}
-  <a class="entry-image" href="{{ post.url | relative_url }}">
+  <a class="entry-image" tabindex="-1" aria-hidden="true" href="{{ post.url | relative_url }}">
     <img class="thumbnail"
          src="{{ post.image | relative_url }}"
-         alt="{{ post.title | escape }}"
+         alt=""
+         width="1200" height="900"
          loading="lazy">
   </a>
   {% endif %}
