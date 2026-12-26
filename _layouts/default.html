@@ -9,9 +9,30 @@
 </head>
 <body>
   <header class="masthead">
-    <a class="brand" href="{{ '/' | relative_url }}">JOURNAL<span>.</span></a>
+
+  <a class="brand" href="{{ '/' | relative_url }}">
+    JOURNAL<span>.</span>
+  </a>
+
+  <!-- Menú escritorio -->
+  <nav class="nav-desktop" aria-label="Navegación principal">
+    <a href="{{ '/filosofia/' | relative_url }}">Filosofía editorial</a>
     <a class="lab" href="https://evanavas.dev/">EVANAVAS.DEV</a>
-  </header>
+  </nav>
+
+  <!-- Menú móvil -->
+  <details class="nav-mobile">
+    <summary aria-label="Menú de navegación">
+      <span class="hamburger" aria-hidden="true"></span>
+    </summary>
+
+    <nav class="nav-mobile-links" aria-label="Navegación móvil">
+      <a href="{{ '/filosofia/' | relative_url }}">Filosofía editorial</a>
+      <a class="lab" href="https://evanavas.dev/">EVANAVAS.DEV</a>
+    </nav>
+  </details>
+
+</header>
   <main id="contenido">{{ content }}</main>
   <footer>EVANAVAS.DEV — Creative Data &amp; AI Lab</footer>
 </body>
