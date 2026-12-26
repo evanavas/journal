@@ -6,7 +6,7 @@ series: "Heart of the Lake"
 tipo: "Ensayo filosófico-tecnológico"
 orden: 3
 tags: [IA, filosofía, emergencia, conciencia, simulación, autonomía]
-image: /assets/images/la-humanidad-emergente.png
+image: /assets/images/la-humanidad-emergente.svg
 ---
 
 ## Resumen
