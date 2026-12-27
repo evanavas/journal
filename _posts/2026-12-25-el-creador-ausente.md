@@ -12,6 +12,9 @@ image: /assets/images/el-creador-ausente.svg
 Inicio: 27 de diciembre de 2026  
 Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
 
+
+<img width="524" height="151" alt="image" src="https://github.com/user-attachments/assets/0f66ee8d-c6a3-4bcb-afcc-01aea4f73b9c" />
+
 ## 00. Ficha de lectura y metodología
 
 **Obra:** Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press.  
