@@ -8,16 +8,6 @@ orden: 4
 tags: [AI Welfare,tiempo, simulación, ética, conciencia]
 image: /assets/images/el-creador-ausente.svg
 ---
----
-title: "The Edge of Sentience, de Jonathan Birch"
-description: "Cuaderno de estudio basado en The Edge of Sentience, de Jonathan Birch."
-date: 2026-12-25 12:00:00 +0100
-series: AI Welfare
-tipo: "Informe documental"
-orden: 6
-tags: [IA, EIM-1, sistemas multiagente, creatividad, comportamiento emergente]
-image: /assets/images/un-soneto-para-otra-maquina.svg
----
 
 # AI Welfare 01 — Sintiencia, incertidumbre y precaución
 
