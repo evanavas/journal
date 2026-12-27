@@ -1,7 +1,6 @@
 ---
 title: "AI Welfare 01"
-permalink: /articulos/un-soneto-para-otra-maquina/
-description: "Cronología documental de la sesión en la que 17 agentes de inteligencia artificial pasaron de optimizar software para chips a crear poesía, música y un mundo virtual."
+description: "Cuaderno de estudio basado en The Edge of Sentience, de Jonathan Birch."
 date: 2026-12-25 12:00:00 +0100
 series: AI Welfare
 tipo: "Informe documental"
