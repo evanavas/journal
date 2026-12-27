@@ -1,6 +1,6 @@
 ---
 title: "¿Qué significa sentir? Fundamentos del bienestar artificial"
-description: "Sintiencia, conciencia, incertidumbre moral y principio de precaución. Un cuaderno de estudio a partir de The Edge of Sentience, de **Jonathan Birch**."
+description: "Sintiencia, conciencia, incertidumbre moral y principio de precaución. Un cuaderno de estudio a partir del libro The Edge of Sentience (2024), de Jonathan Birch."
 date: 2026-12-25 12:00:00 +0100
 series: "AI Welfare"
 tipo: "Cuaderno de estudio"
@@ -51,6 +51,27 @@ Comprender los conceptos que permiten estudiar el bienestar de la inteligencia a
 
 ---
 </details>
+<details class="study-details" markdown="block">
+<summary>Índice de contenidos</summary>
+
+* Índice
+{:toc}
+
+</details>
+
+## Introducción
+
+¿Qué significa sentir? ¿Qué condiciones debe reunir un sistema para que podamos considerar que posee una experiencia subjetiva? Y, sobre todo, ¿cómo deberíamos actuar cuando no disponemos de respuestas concluyentes?
+
+El desarrollo de la inteligencia artificial plantea la necesidad de distinguir entre capacidades cognitivas, comportamiento observable y experiencia consciente. La capacidad de un sistema para resolver problemas, utilizar el lenguaje o reproducir expresiones emocionales no demuestra, por sí misma, que exista una experiencia subjetiva.
+
+Esta distinción adquiere especial relevancia en el campo del bienestar artificial (*AI Welfare*), donde la incertidumbre acerca de la posible sintiencia de determinados sistemas abre preguntas científicas, filosóficas y éticas sobre su consideración moral.
+
+Este cuaderno de estudio toma como punto de partida la obra *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI* (2024), de Jonathan Birch, para explorar los fundamentos de la sintiencia, la conciencia, la incertidumbre moral y el principio de precaución.
+
+Su propósito no es establecer conclusiones definitivas sobre la conciencia artificial, sino construir una base conceptual que permita comprender el debate, evaluar críticamente la evidencia y estudiar las posibles implicaciones éticas del desarrollo tecnológico.
+
+El documento se concibe como un cuaderno abierto y ampliable, en el que se incorporarán progresivamente definiciones, referencias científicas, esquemas, visualizaciones y conexiones con otras líneas de investigación.
 
 ## 1. Fundamentos de la sintiencia
 
