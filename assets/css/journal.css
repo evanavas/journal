@@ -150,3 +150,34 @@ img { max-width: 100%; height: auto; }
     padding: 8px 0;
   }
 }
+/* Desplegables de estudio */
+
+.study-details {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 1.5rem 0;
+  padding: .8rem 0;
+  font-size: .9rem;
+}
+
+.study-details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.study-details[open] summary {
+  margin-bottom: 1rem;
+}
+
+/* Autoría y notas bibliográficas */
+
+.study-meta,
+.source-note {
+  font-size: .8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.source-note {
+  margin: .5rem 0 1.5rem;
+}
