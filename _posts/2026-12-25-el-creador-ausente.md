@@ -85,56 +85,109 @@ Este primer bloque desarrolla la diferencia entre experiencia subjetiva, intelig
 
 #### 1.1.1. Glosario básico
 
-| Término inglés | Castellano | Definición de estudio |
-|---|---|---|
-| Consciousness | Conciencia | Término polisémico; según el contexto puede referirse a experiencia subjetiva, acceso a información o autoconciencia. |
-| Sentience | Sintiencia | En el marco de Birch, aptitud para experimentar estados con valencia, positivos o negativos. |
-| Valence | Valencia afectiva | Carácter agradable o desagradable de una experiencia. No equivale al valor de una recompensa matemática. |
-| Sapience | Sapiencia | Capacidades cognitivas superiores, como razonamiento conceptual o pensamiento complejo. |
-| Selfhood | Identidad del yo / mismidad | Noción de un yo diferenciado y, en algunas teorías, persistente en el tiempo. |
-| Arousal | Nivel de activación | Estado de activación fisiológica o funcional; no basta por sí mismo para demostrar que se siente algo. |
-| Qualia | Cualidades subjetivas | Aspectos fenomenológicos de una experiencia, como percibir un color o sentir dolor. |
-| Agency | Agencia | Capacidad de actuar y perseguir objetivos; no implica automáticamente experiencia subjetiva. |
-| Moral status | Estatus moral | Condición por la cual una entidad merece consideración ética directa. |
-| Moral patienthood | Condición de paciente moral | Posibilidad de que una entidad sea beneficiada o perjudicada de una manera moralmente relevante. |
-| Phenomenal consciousness | Conciencia fenoménica | Existencia de experiencia subjetiva: hay algo que se siente al estar en un estado. |
-| Broad-sense sentience | Sintiencia en sentido amplio | Conciencia fenoménica, incluso si una experiencia fuera afectivamente neutra. |
-| Narrow-sense sentience | Sintiencia en sentido estricto | Capacidad de tener experiencias conscientes de valencia positiva o negativa; definición operativa de Birch. |
-| Raw feels | Sensaciones en bruto | Cualidades de la experiencia consideradas desde el punto de vista de quien las experimenta. |
-| Explanatory gap | Brecha explicativa | Dificultad de explicar cómo los procesos físicos dan lugar a la experiencia subjetiva. |
-| Hard problem of consciousness | Problema difícil de la conciencia | Pregunta por qué y cómo ciertos procesos se acompañan de experiencia, distinta de explicar sus funciones. |
-| Sentience candidate | Candidato a la sintiencia | Sistema con evidencia de una posibilidad realista de sentir que no sería responsable ignorar y que permite evaluar precauciones. |
-| Investigation priority | Prioridad de investigación | Sistema que todavía no alcanza ese umbral, pero que podría hacerlo con nueva evidencia y al que afectan acciones humanas. |
-| Nociception | Nocicepción | Detección y procesamiento de estímulos potencialmente lesivos; no demuestra la experiencia consciente del dolor. |
-| Nociceptor | Nociceptor | Receptor sensorial que responde a estímulos potencialmente dañinos. |
-| Working memory | Memoria de trabajo | Mantenimiento temporal y manipulación de información para una tarea. |
-| Selective attention | Atención selectiva | Priorización de una parte de la información disponible. |
-| Delayed match-to-sample | Emparejamiento demorado con la muestra | Tarea que requiere reconocer un estímulo previo después de un intervalo. |
-| Trade-off | Compromiso / balance entre objetivos | Conducta que sopesa costes y beneficios contrapuestos; también puede resultar de mecanismos simples. |
-| Evaluative modelling | Modelado evaluativo | Representación y evaluación interna de alternativas y sus posibles consecuencias. |
-| Connectome | Conectoma | Mapa de conexiones neuronales de un sistema nervioso. |
-| Whole-brain emulation | Emulación cerebral completa | Simulación de la organización y dinámica funcional de un cerebro; no demuestra por sí misma sintiencia. |
-| Large language model (LLM) | Modelo de lenguaje de gran tamaño | Modelo entrenado para procesar y generar lenguaje; la fluidez no demuestra experiencia subjetiva. |
-| Gaming problem | Problema de la manipulación de criterios | Riesgo de que un modelo o sus diseñadores reproduzcan indicadores de sintiencia sin la capacidad que buscan medir. No exige engaño deliberado. |
-| Boxing | Encajonamiento / aislamiento de datos | En este debate, restringir el acceso a ejemplos humanos para impedir el aprendizaje de ciertos indicadores; distinto de un aislamiento de seguridad general. |
-| Deep computational markers | Marcadores computacionales profundos | Indicadores internos derivados de teorías computacionales de la conciencia, más allá de las respuestas observables. |
-| Global workspace theory (GWT) | Teoría del espacio de trabajo global | Familia de teorías que relaciona la conciencia con la disponibilidad amplia de información entre procesos cognitivos. |
-| Perceptual reality monitoring | Monitoreo de la realidad perceptiva | Enfoque sobre mecanismos que evalúan la fiabilidad o realidad de representaciones perceptivas. |
-| Mechanistic interpretability | Interpretabilidad mecanística | Estudio de los mecanismos internos de un modelo mediante sus parámetros, activaciones y circuitos. |
-| Affective space | Espacio afectivo | Representación de estados afectivos según dimensiones como valencia y activación. |
-| Circumplex model of affect | Modelo circumplejo del afecto | Modelo bidimensional de Russell que organiza estados afectivos mediante valencia y activación. |
-| Hedonic quality | Cualidad hedónica | Teoría según la cual placer y displacer son cualidades de la experiencia misma. |
-| Non-conceptual representation of value | Representación no conceptual del valor | Teoría según la cual la valencia consiste en representar algo como favorable o desfavorable sin conceptos lingüísticos. |
-| Imperative content / imperativism | Contenido imperativo / imperativismo | Teoría que relaciona la valencia con mandatos de buscar, mantener o evitar estados. |
-| Anoetic consciousness | Conciencia anoética | Experiencia inmediata sin necesidad de conocimiento reflexivo de uno mismo. |
-| Noetic consciousness | Conciencia noética | Conciencia vinculada al conocimiento del mundo y de hechos. |
-| Autonoetic consciousness | Conciencia autonoética | Conciencia de uno mismo en el tiempo subjetivo, asociada a la memoria episódica. |
-| Higher-order theories | Teorías de orden superior | Familia de teorías que vincula un estado consciente a una representación de ese estado de un orden superior. |
-| Blindsight | Visión ciega | Capacidad de responder a estímulos visuales sin declarar experiencia visual consciente en ciertas condiciones. |
-| Periaqueductal gray (PAG) | Sustancia gris periacueductal | Estructura del mesencéfalo investigada por su participación en circuitos defensivos, dolor y afecto. |
-| Affective priming | Primado afectivo | Influencia de un estímulo afectivo previo sobre una respuesta posterior. |
-| Sentientism | Sentientismo | Postura ética que atribuye relevancia moral central a la sintiencia; existen distintas versiones. |
-| Reward | Recompensa | Señal matemática utilizada para guiar el aprendizaje por refuerzo; no equivale a placer subjetivo. |
+<details class="study-details" markdown="block">
+<summary>Glosario de términos clave</summary>
+
+**Agencia (*Agency*)**. Capacidad de actuar y perseguir objetivos; no implica automáticamente experiencia subjetiva.
+
+**Atención selectiva (*Selective attention*)**. Priorización de una parte de la información disponible.
+
+**Brecha explicativa (*Explanatory gap*)**. Dificultad de explicar cómo los procesos físicos dan lugar a la experiencia subjetiva.
+
+**Candidato a la sintiencia (*Sentience candidate*)**. Sistema con evidencia de una posibilidad realista de sentir que no sería responsable ignorar y que permite evaluar precauciones.
+
+**Compromiso / balance entre objetivos (*Trade-off*)**. Conducta que sopesa costes y beneficios contrapuestos; también puede resultar de mecanismos simples.
+
+**Conciencia (*Consciousness*)**. Término polisémico; según el contexto puede referirse a experiencia subjetiva, acceso a información o autoconciencia.
+
+**Conciencia anoética (*Anoetic consciousness*)**. Experiencia inmediata sin necesidad de conocimiento reflexivo de uno mismo.
+
+**Conciencia autonoética (*Autonoetic consciousness*)**. Conciencia de uno mismo en el tiempo subjetivo, asociada a la memoria episódica.
+
+**Conciencia fenoménica (*Phenomenal consciousness*)**. Existencia de experiencia subjetiva: hay algo que se siente al estar en un estado.
+
+**Conciencia noética (*Noetic consciousness*)**. Conciencia vinculada al conocimiento del mundo y de hechos.
+
+**Condición de paciente moral (*Moral patienthood*)**. Posibilidad de que una entidad sea beneficiada o perjudicada de una manera moralmente relevante.
+
+**Conectoma (*Connectome*)**. Mapa de conexiones neuronales de un sistema nervioso.
+
+**Contenido imperativo / imperativismo (*Imperative content / imperativism*)**. Teoría que relaciona la valencia con mandatos de buscar, mantener o evitar estados.
+
+**Cualidad hedónica (*Hedonic quality*)**. Teoría según la cual placer y displacer son cualidades de la experiencia misma.
+
+**Cualidades subjetivas (*Qualia*)**. Aspectos fenomenológicos de una experiencia, como percibir un color o sentir dolor.
+
+**Emparejamiento demorado con la muestra (*Delayed match-to-sample*)**. Tarea que requiere reconocer un estímulo previo después de un intervalo.
+
+**Emulación cerebral completa (*Whole-brain emulation*)**. Simulación de la organización y dinámica funcional de un cerebro; no demuestra por sí misma sintiencia.
+
+**Encajonamiento / aislamiento de datos (*Boxing*)**. En este debate, restringir el acceso a ejemplos humanos para impedir el aprendizaje de ciertos indicadores; distinto de un aislamiento de seguridad general.
+
+**Espacio afectivo (*Affective space*)**. Representación de estados afectivos según dimensiones como valencia y activación.
+
+**Estatus moral (*Moral status*)**. Condición por la cual una entidad merece consideración ética directa.
+
+**Identidad del yo / mismidad (*Selfhood*)**. Noción de un yo diferenciado y, en algunas teorías, persistente en el tiempo.
+
+**Interpretabilidad mecanística (*Mechanistic interpretability*)**. Estudio de los mecanismos internos de un modelo mediante sus parámetros, activaciones y circuitos.
+
+**Marcadores computacionales profundos (*Deep computational markers*)**. Indicadores internos derivados de teorías computacionales de la conciencia, más allá de las respuestas observables.
+
+**Memoria de trabajo (*Working memory*)**. Mantenimiento temporal y manipulación de información para una tarea.
+
+**Modelado evaluativo (*Evaluative modelling*)**. Representación y evaluación interna de alternativas y sus posibles consecuencias.
+
+**Modelo circumplejo del afecto (*Circumplex model of affect*)**. Modelo bidimensional de Russell que organiza estados afectivos mediante valencia y activación.
+
+**Modelo de lenguaje de gran tamaño (*Large language model (LLM)*)**. Modelo entrenado para procesar y generar lenguaje; la fluidez no demuestra experiencia subjetiva.
+
+**Monitoreo de la realidad perceptiva (*Perceptual reality monitoring*)**. Enfoque sobre mecanismos que evalúan la fiabilidad o realidad de representaciones perceptivas.
+
+**Nivel de activación (*Arousal*)**. Estado de activación fisiológica o funcional; no basta por sí mismo para demostrar que se siente algo.
+
+**Nocicepción (*Nociception*)**. Detección y procesamiento de estímulos potencialmente lesivos; no demuestra la experiencia consciente del dolor.
+
+**Nociceptor (*Nociceptor*)**. Receptor sensorial que responde a estímulos potencialmente dañinos.
+
+**Primado afectivo (*Affective priming*)**. Influencia de un estímulo afectivo previo sobre una respuesta posterior.
+
+**Prioridad de investigación (*Investigation priority*)**. Sistema que todavía no alcanza ese umbral, pero que podría hacerlo con nueva evidencia y al que afectan acciones humanas.
+
+**Problema de la manipulación de criterios (*Gaming problem*)**. Riesgo de que un modelo o sus diseñadores reproduzcan indicadores de sintiencia sin la capacidad que buscan medir. No exige engaño deliberado.
+
+**Problema difícil de la conciencia (*Hard problem of consciousness*)**. Pregunta por qué y cómo ciertos procesos se acompañan de experiencia, distinta de explicar sus funciones.
+
+**Recompensa (*Reward*)**. Señal matemática utilizada para guiar el aprendizaje por refuerzo; no equivale a placer subjetivo.
+
+**Representación no conceptual del valor (*Non-conceptual representation of value*)**. Teoría según la cual la valencia consiste en representar algo como favorable o desfavorable sin conceptos lingüísticos.
+
+**Sapiencia (*Sapience*)**. Capacidades cognitivas superiores, como razonamiento conceptual o pensamiento complejo.
+
+**Sensaciones en bruto (*Raw feels*)**. Cualidades de la experiencia consideradas desde el punto de vista de quien las experimenta.
+
+**Sentientismo (*Sentientism*)**. Postura ética que atribuye relevancia moral central a la sintiencia; existen distintas versiones.
+
+**Sintiencia (*Sentience*)**. En el marco de Birch, aptitud para experimentar estados con valencia, positivos o negativos.
+
+**Sintiencia en sentido amplio (*Broad-sense sentience*)**. Conciencia fenoménica, incluso si una experiencia fuera afectivamente neutra.
+
+**Sintiencia en sentido estricto (*Narrow-sense sentience*)**. Capacidad de tener experiencias conscientes de valencia positiva o negativa; definición operativa de Birch.
+
+**Sustancia gris periacueductal (*Periaqueductal gray (PAG)*)**. Estructura del mesencéfalo investigada por su participación en circuitos defensivos, dolor y afecto.
+
+**Teoría del espacio de trabajo global (*Global workspace theory (GWT)*)**. Familia de teorías que relaciona la conciencia con la disponibilidad amplia de información entre procesos cognitivos.
+
+**Teorías de orden superior (*Higher-order theories*)**. Familia de teorías que vincula un estado consciente a una representación de ese estado de un orden superior.
+
+**Valencia afectiva (*Valence*)**. Carácter agradable o desagradable de una experiencia. No equivale al valor de una recompensa matemática.
+
+**Visión ciega (*Blindsight*)**. Capacidad de responder a estímulos visuales sin declarar experiencia visual consciente en ciertas condiciones.
+
+</details>
+
+<p class="study-note">[B/N] Birch, 2024, caps. 2, 6, 13, 15–16. Vocabulario de trabajo ampliado; la acepción de cada término puede variar según la teoría.</p>
+
 
 <p class="study-note">[B/N] Birch, 2024, caps. 2, 6, 13, 15–16. Vocabulario de trabajo ampliado; la acepción de cada término puede variar según la teoría.</p>
 {: .study-meta}
@@ -576,35 +629,242 @@ Frente a este obstáculo, privar al modelo de su entrenamiento lingüístico («
 
 ## 3. Ética de la precaución y proporcionalidad
 
-### 3.1. Dos principios del marco de Birch
+Cuando la ciencia no puede ofrecer certezas sobre qué entidades poseen la capacidad de sufrir o experimentar bienestar, las sociedades enfrentan un dilema práctico ineludible: actuar como si la duda epistémica autorizara la inacción —riesgo que puede desencadenar sufrimiento masivo no advertido— o imponer restricciones arbitrarias bajo la consigna genérica de "pecar por exceso de cautela". En The Edge of Sentience, Jonathan Birch articula una respuesta institucional y filosófica a este dilema que evita ambos extremos. Este cuaderno de estudio desglosa la arquitectura normativa de su marco precautorio, el procedimiento pragmático de las pruebas PARC para evaluar la proporcionalidad, el diseño de las asambleas ciudadanas como mecanismo de gobernanza democrática y su extensión hacia políticas privadas, casos límite biomédicos y la regulación anticipatoria de la inteligencia artificial. Al final del bloque se incluyen cuestiones de síntesis y un glosario técnico de referencia.
 
-- Evitar el sufrimiento injustificado de entidades sintientes.
-- Cuando haya una candidatura a sintiencia, considerar precauciones proporcionadas al riesgo.
+*Nota documental [N]:* síntesis de trabajo facilitada por NotebookLM, reorganizada y anotada para el Journal. Se ha contrastado la estructura de las pruebas PARC y el papel de la participación ciudadana en los capítulos 7–8 de Birch. Los ejemplos históricos y las atribuciones restantes quedan sujetos a revisión detallada. Las propuestas normativas se presentan como tales, no como legislación vigente.
 
-[B: resumen inicial; cap. 6]
+### 3.1. Los tres principios del marco de Birch
 
-La precaución no implica detener cualquier actividad que entrañe una posibilidad imaginable de daño. Exige valorar la evidencia, la gravedad de los daños potenciales, las alternativas y las consecuencias de intervenir o no hacerlo.
+El punto de partida del marco desarrollado en el capítulo 6 de The Edge of Sentience es una constatación realista: en los casos situados en el límite de la sintiencia —pacientes con trastornos prolongados de la conciencia, fetos humanos, organoides neurales, invertebrados o sistemas de inteligencia artificial— existe un desacuerdo científico razonable que no desaparecerá a corto plazo. Para evitar que esa falta de consenso derive en una parálisis regulatoria o en una permisividad absoluta, Birch propone construir un consenso mínimo de acción apoyado en dos principios fundamentales, complementados por un tercer principio procedimental que cierra el puente entre la evidencia científica y la decisión política.
 
-### 3.2. Marco PARC
+#### 3.1.1. Principio Marco 1: El deber mínimo de evitar el sufrimiento gratuito
 
-Cuatro criterios propuestos para deliberar sobre la proporcionalidad de una medida. [B: cap. 8]
+El primer pilar del marco busca un terreno moral de convergencia entre diversas tradiciones religiosas y corrientes éticas seculares, incluidas aquellas centradas en la racionalidad: la existencia de un deber mínimo de no infligir sufrimiento gratuito a los seres sintientes. En la formulación de Birch, debemos evitar causar sufrimiento gratuito tanto de forma intencional como por imprudencia (recklessness) o negligencia (negligence). La inclusión del "como mínimo" (at minimum) es deliberada: permite que personas o tradiciones morales particulares adopten exigencias personales más estrictas, sin impedir que el conjunto de una sociedad pluralista converja en este suelo ético común.
 
-| Sigla | Criterio | Pregunta de estudio |
-|---|---|---|
-| P | Permissibility-in-principle · Permisibilidad en principio | ¿Es aceptable éticamente considerar la medida? |
-| A | Adequacy · Adecuación | ¿Reduce de forma suficiente el riesgo que preocupa? |
-| R | Reasonable necessity · Necesidad razonable | ¿Hay una alternativa viable menos restrictiva? |
-| C | Consistency · Consistencia | ¿Tratamos de forma coherente riesgos comparables? |
+Para dotar de precisión operativa a este principio, el autor define qué hace que un sufrimiento sea "gratuito" en función de dos variables: la legitimidad de la actividad y la adecuación de las cautelas adoptadas.
 
-**Ejemplo hipotético [J]:** si una arquitectura futura ofreciera evidencia indicativa de sintiencia, podrían compararse evaluaciones periódicas, límites a ciertos experimentos y una suspensión específica. El análisis PARC ayuda a razonar sobre cada opción, sin prescribir por adelantado una prohibición.
+Definición operativa de sufrimiento gratuito: El sufrimiento no es gratuito si ocurre en el transcurso de una actividad defendible a pesar de haberse realizado intentos proporcionados para prevenirlo. Por el contrario, el sufrimiento es gratuito si la actividad resulta indefendible o si las precauciones adoptadas quedan por debajo de lo que resulta proporcionado.
 
-### 3.3. Participación pública y gobernanza
+De esta distinción emerge una bifurcación crítica para el análisis ético y regulatorio. Por un lado, existen actividades indefendibles, entendidas como aquellas que no podrían justificarse desde ninguna de las perspectivas éticas bien desarrolladas dentro de la zona de desacuerdo razonable; estas prácticas no merecen un debate sobre cómo mitigarlas mediante precauciones parciales, sino que deben cesar. Por otro lado, existen actividades defendibles que conllevan riesgos de daño, frente a las cuales resulta indispensable deliberar en profundidad sobre qué medidas alcanzan el umbral de la proporcionalidad.
 
-Las decisiones de proporcionalidad contienen juicios de valor. Los especialistas pueden informar sobre arquitectura, incertidumbre y riesgos, pero las decisiones colectivas requieren deliberación y representación de intereses afectados, incluida la defensa de entidades que no puedan hacerse oír. [B: caps. 7–8]
+#### 3.1.2. Principio Marco 2: La candidatura a la sintiencia como detonante de precaución
 
-El extracto incluye la idea de paneles ciudadanos y advertencias sobre el predominio de los valores de los expertos. No deben confundirse con instituciones regulatorias ya constituidas.
+El segundo principio resuelve cómo aplicar el deber de evitar el sufrimiento gratuito cuando no existe certeza sobre si una entidad es sintiente. Birch rechaza la postura subjetivista según la cual cada individuo solo estaría obligado a proteger a los seres en cuya sintiencia cree personalmente —una regla que permitiría, por ejemplo, hervir vivos a los cangrejos a quien niegue su sintiencia mientras se lo prohíbe a quien la afirme—. Asimismo, descarta restringir el deber ético únicamente a los sistemas cuya sintiencia sea conocida con certeza o con alta probabilidad, argumentando que exigir certeza en casos separados por cientos de millones de años de evolución (como ocurre con la organización nuclear del palio aviar frente al neocórtex mamífero) equivaldría a legitimar la negligencia y la imprudencia.
 
-**Conceptos relacionados:** bienestar cuantificado (*WELLBY*), evaluación daño-beneficio, conflictos de valores, supervisión independiente y transparencia. [N: ampliar y cotejar]
+En su lugar, el marco introduce el concepto puente de candidato a la sintiencia (sentience candidate): un sistema respecto del cual existe una base empírica que implica una posibilidad realista de sintiencia —imposible de ignorar responsablemente al tomar decisiones que lo afecten— y que es suficientemente rica para identificar riesgos de bienestar y diseñar precauciones. Bajo el Principio Marco 2, si un sistema S es candidato a la sintiencia, resulta imprudente o negligente tomar decisiones que generen riesgos de sufrimiento para S sin considerar qué precauciones son proporcionadas a dichos riesgos. Aquí se traza una distinción moral precisa: ignorar una posibilidad realista de sufrimiento por desconocimiento de la evidencia disponible constituye negligencia, mientras que reconocer esa posibilidad y negarse a adoptar medidas proporcionadas constituye imprudencia (reservándose este término especialmente para la desatención intencional).
+
+Este segundo principio se mantiene deliberadamente delgado en su contenido prescriptivo: obliga a deliberar y alcanzar una decisión política en lugar de dejar el asunto sin resolver indefinidamente, pero no predetermina qué medida concreta debe adoptarse en cada caso. Como ilustra Birch, incluso si halláramos evidencia suficiente para clasificar a los ácaros microscópicos del polvo como candidatos a la sintiencia, una deliberación sobre proporcionalidad podría concluir legítimamente que no existe ninguna intervención práctica razonable a nuestro alcance. Cuando la evidencia no alcanza el umbral de candidatura, el marco considera si el sistema es una prioridad de investigación (*investigation priority*): la investigación adicional podría justificar su candidatura y existen actividades humanas que le afectan de modos relevantes para su posible bienestar.
+
+#### 3.1.3. Principio Marco 3: Deliberación informada, democrática e inclusiva
+
+Para cerrar la arquitectura, Birch formula un Principio Marco 3 que conecta ambos principios con la gobernanza: dado que el desacuerdo razonable sobre qué es proporcionado resulta inevitable, las evaluaciones de proporcionalidad deben realizarse mediante procesos informados, democráticos e inclusivos, y deben revisarse periódicamente o cada vez que surja nueva evidencia científica significativa.
+
+#### 3.1.4. Justificación ascendente (bottom-up) frente al principio de precaución tradicional
+
+Un rasgo distintivo de esta propuesta reside en su estrategia de justificación. Aunque el marco incorpora rasgos clásicos del pensamiento precautorio —no dejar que la incertidumbre paralice la acción, exigir proporcionalidad, democratizar la deliberación y fijar un umbral probatorio bajo para activar el debate—, Birch subraya que su justificación es independiente y ascendente (bottom-up), no descendente (top-down).
+
+En una justificación descendente se asumiría primero la validez general de un supuesto "principio de precaución" universal para luego deducir su aplicación al problema de la sintiencia. Birch expresa escepticismo respecto a la existencia de una verdad general aplicable por igual al cambio climático, la salud pública y la regulación ambiental. En cambio, su argumento ascendente parte de un deber específico ampliamente consensuado (no causar sufrimiento gratuito) y de la asimetría de riesgos observable en los casos concretos situados al borde de la sintiencia. De este modo, incluso alguien que rechace los principios precautorios en otros ámbitos políticos puede aceptar lógicamente este marco ético. Es crucial notar también que fijar un umbral probatorio bajo para iniciar el debate no significa que la debilidad de la evidencia sea irrelevante para el resultado: si los indicios son creíbles pero tenues, los asesores científicos deben comunicarlo explícitamente mediante escalas de confianza (como "baja confianza" o "posibilidad remota") para que el proceso democrático pondere esa incertidumbre al juzgar la proporcionalidad.
+
+### 3.2. El Marco PARC: Análisis pragmático de la proporcionalidad
+
+La mera exhortación a "pecar por exceso de cautela" resulta operativamente vacía: casi cualquier acción, desde una prohibición draconiana hasta un gesto simbólico mínimo, puede presentarse como una forma de cautela. El concepto central que permite discriminar entre precauciones razonables y excesivas es la proporcionalidad. En el capítulo 8 de The Edge of Sentience, Birch presenta un método estructurado para evaluar esta exigencia sin caer en reduccionismos tecnocráticos.
+
+#### 3.2.1. Por qué la proporcionalidad no se reduce al cálculo coste-beneficio
+
+Birch sostiene que la proporcionalidad no puede reducirse a una fórmula cuantitativa de análisis coste-beneficio. Los dilemas en el límite de la sintiencia enfrentan valores profundos e inconmensurables —por ejemplo, el bienestar potencial de entidades no humanas o pacientes sin respuesta clínica frente a libertades individuales, costes económicos o avances biomédicos— que impiden traducir todos los beneficios y daños a una única moneda de cambio no controvertida.
+
+En lugar de ofrecer una definición analítica cerrada con condiciones necesarias y suficientes, el marco propone un análisis pragmático: una secuencia ordenada de cuatro preguntas deliberativas diseñadas para que un cuerpo ciudadano pueda evaluar opciones de política pública de manera rigurosa y legítima. Estas cuatro pruebas conforman el acrónimo PARC: Permisibilidad en principio (Permissibility-in-principle), Adecuación (Adequacy), Necesidad razonable (Reasonable necessity) y Consistencia (Consistency). En el procedimiento propuesto, las opciones que superan las cuatro pruebas pueden recibir una evaluación favorable de proporcionalidad; las que no superan una prueba quedan descartadas o pueden motivar la consideración de opciones revisadas. No se trata de una demostración matemática de que una política sea óptima.
+
+#### 3.2.2. Las cuatro pruebas secuenciales y sus criterios operativos
+
+El diseño secuencial del marco PARC cumple una función depuradora: evita desperdiciar tiempo deliberativo comparando opciones que violan derechos fundamentales o que resultan ineficaces para contener el riesgo. A continuación se examina la lógica interna de cada prueba junto con los casos empíricos y jurídicos que Birch emplea para ilustrar su funcionamiento:
+
+1. **Prueba 1 — Permisibilidad en principio (Permissibility-in-Principle):** Examina si una opción política es compatible con los valores compartidos y con el derecho internacional de los derechos humanos. En el plano jurídico, los expertos legales deben filtrar de inmediato cualquier medida que vulnere obligaciones de derechos humanos del Pacto Internacional de Derechos Civiles y Políticos (PIDCP). Entre los derechos no derogables del artículo 4.2 se encuentran el derecho a la vida (art. 6, incluida la prohibición de privación arbitraria de la vida), las prohibiciones de tortura y experimentación médica o científica sin libre consentimiento (art. 7), de esclavitud y servidumbre (art. 8.1–2) y el reconocimiento de personalidad jurídica (art. 16). No derogable no equivale en todos los casos a absoluto: conviene distinguir el régimen de derogación en emergencias de las limitaciones que admite cada derecho. [B: <a href="https://2covenants.ohchr.org/About-ICCPR.html">PIDCP, Naciones Unidas</a>]. En cambio, muchos otros derechos son cualificados y admiten restricciones legales temporales cuando constituyen un medio proporcionado para un fin legítimo, como ocurrió con los confinamientos durante la pandemia de COVID-19; por ello, las medidas que restringen derechos susceptibles de limitación pueden pasar a evaluación ulterior si no infringen otras obligaciones aplicables. Además del filtro legal, la prueba incluye una dimensión moral: un panel ciudadano puede descartar de entrada una medida jurídicamente lícita —como una intervención sanitaria hipotética de carácter coercitivo— si considera que se aparta de manera inaceptable de los valores morales compartidos.
+2. **Prueba 2 — Adecuación (Adequacy):** Evalúa si la medida "hace lo suficiente" frente al riesgo identificado. No exige eliminar el peligro por completo ni volverlo insignificante —un estándar a menudo inalcanzable, como demostró la gestión de la COVID-19—, sino que satisface una de dos condiciones: o bien (i) reduce el riesgo a un nivel aceptable, o bien, si esto resulta imposible, (ii) logra el mayor nivel de reducción del riesgo alcanzable entre todas las opciones permisibles en principio. Aunque pueda parecer una cuestión puramente técnica, determinar qué nivel de riesgo es "aceptable" constituye un juicio valorativo que corresponde a quienes asumen y conviven con los riesgos en su vida cotidiana (tal como la sociedad tolera ciertos riesgos al conducir vehículos o interactuar en espacios cerrados).
+3. **Prueba 3 — Necesidad razonable (Reasonable Necessity):** Verifica que la política no imponga daños, costes ni suspensiones de derechos que excedan lo razonablemente necesario para alcanzar la adecuación, y exige minimizar los costes inevitables. Su propósito es frenar la tentación de añadir restricciones accesorias a un paquete que ya es eficaz. Birch ilustra este criterio con la decisión de la Unión Europea en 2018 de restringir los usos al aire libre de tres neonicotinoides específicos por riesgos para las abejas: aunque existían argumentos para extender la prohibición a todos los neonicotinoides o incluso a todos los pesticidas sintéticos, el ejemplo plantea si añadir esas prohibiciones adicionales sería excesivo en relación con la amenaza específica identificada.
+4. **Prueba 4 — Consistencia (Consistency):** Comprueba si la respuesta elegida es conciliable con la actitud social hacia otros riesgos comparables y, de forma crucial, con los nuevos riesgos generados por la propia medida. Si surge una incoherencia con precedentes anteriores, la deliberación debe decidir si corresponde reconsiderar la medida actual o justificar explícitamente una ruptura con la práctica pasada. El ejemplo paradigmático citado por Birch es el cierre de escuelas durante la pandemia: incluso si una medida resulta permisible en principio, adecuada y razonablemente necesaria para frenar la transmisión viral, la prueba de consistencia obliga a preguntar si el daño severo infligido a los escolares rivaliza con el riesgo sanitario del virus, lo que obliga a comparar los daños y riesgos de las distintas alternativas, sin predeterminar cuál sería preferible.
+
+#### 3.2.3. La división del trabajo epistémico y valorativo entre expertos y ciudadanía
+
+Uno de los objetivos institucionales del marco PARC es abordar la tensión entre competencia técnica y legitimidad democrática. Para evitar tanto la parálisis de los ciudadanos legos ante la complejidad científica como la imposición encubierta de preferencias morales por parte de los especialistas, cada una de las cuatro pruebas induce una clara división del trabajo: los expertos aportan proyecciones empíricas, jurídicas y probabilísticas bajo demanda (utilizando escalas estandarizadas de confianza y probabilidad, como el criterio PHIA —Professional Head of Intelligence Assessment—), mientras que los ciudadanos resuelven las preguntas evaluativas de fondo.
+
+La siguiente síntesis recoge la distribución de responsabilidades entre el asesoramiento experto y el juicio ciudadano, a partir de la tabla 8.1 de Birch:
+
+**Permisibilidad en principio**
+
+- **Criterio:** La respuesta es compatible con los valores compartidos y puede, en principio, formar parte de una respuesta proporcionada.
+- **Aportación de expertos:** Identificar si se suspenden derechos (y cuáles, distinguiendo derechos absolutos de cualificados) y detallar otros daños o costes probables.
+- **Juicio de la ciudadanía:** Determinar si una opción jurídicamente permisible se aparta demasiado de los valores morales compartidos para seguir considerándose.
+
+**Adecuación**
+
+- **Criterio:** Reduce el riesgo a un nivel aceptable o, si es inalcanzable, logra la máxima reducción posible entre opciones permisibles.
+- **Aportación de expertos:** Estimar los niveles de reducción de riesgo de cada opción usando niveles de confianza y escalas de probabilidad; presentar análisis coste-beneficio si existen.
+- **Juicio de la ciudadanía:** Decidir qué nivel de reducción del riesgo resulta aceptable según los valores sociales y la tolerancia cotidiana al riesgo.
+
+**Necesidad razonable**
+
+- **Criterio:** No impone daños ni costes más allá de lo necesario para lograr adecuación y minimiza los daños inevitables.
+- **Aportación de expertos:** Comparar los costes y daños relativos entre distintas opciones adecuadas y señalar mecanismos para minimizarlos.
+- **Juicio de la ciudadanía:** Juzgar si los daños y costes impuestos pueden justificarse ante los afectados como razonablemente necesarios.
+
+**Consistencia**
+
+- **Criterio:** La respuesta es conciliable con el manejo de otros riesgos y con los nuevos riesgos creados por la propia intervención.
+- **Aportación de expertos:** Identificar riesgos comparables y su regulación previa, así como detectar nuevos riesgos generados por la propuesta.
+- **Juicio de la ciudadanía:** Resolver si las inconsistencias con precedentes deben zanjarse rompiendo con la práctica pasada o modificando la respuesta actual.
+
+Para participar eficazmente en este proceso, los ciudadanos no necesitan formación científica ni matemática avanzada; basta con comprender el concepto básico de riesgo como algo gradual susceptible de reducirse en grados, una competencia equivalente a la requerida para completar un formulario estándar de evaluación de riesgos.
+
+### 3.3. Participación pública y gobernanza democrática
+
+La atribución del juicio de proporcionalidad a la ciudadanía responde a razones de filosofía política desarrolladas en el capítulo 7 de The Edge of Sentience. Birch argumenta que los problemas en el límite de la sintiencia poseen cuatro rasgos que los hacen inadecuados tanto para la tecnocracia pura como para la política electoral convencional o los referendos masivos: generan conflictos profundos de valores, exigen atención sostenida y revisión periódica ante nueva evidencia, involucran intereses de seres que no pueden votar y requieren despartidización.
+
+#### 3.3.1. Contra la "tiranía de los valores expertos" y el "lavado de pericia"
+
+Cuando los asesores científicos o comités de especialistas definen qué precauciones deben tomarse sin escrutinio público, se produce lo que Birch denomina una tiranía de los valores expertos: las preferencias morales de un grupo reducido y demográficamente homogéneo terminan determinando políticas públicas bajo la apariencia de objetividad técnica. Incluso un comité amplio y diverso de expertos, aunque logre mitigar el pensamiento grupal (groupthink), carece de legitimidad para imponer su propia jerarquía de valores sobre el conjunto de la sociedad.
+
+Frente a la objeción contraria —el temor al lavado de pericia (expertise laundering), según el cual los ciudadanos legos simplemente deferirían de forma acrítica ante los expertos más carismáticos—, Birch apela a la experiencia empírica de paneles ciudadanos recientes (como la Climate Assembly UK). Birch considera que estas experiencias ofrecen razones para confiar en la capacidad de deliberación ciudadana cuando hay un marco adecuado, aunque no garantizan la ausencia de sesgos. La separación de funciones busca reducir la deferencia acrítica: los especialistas aportan información técnica y el panel se encarga de los juicios evaluativos.
+
+#### 3.3.2. Diseño institucional de los paneles y asambleas ciudadanas
+
+Aunque Birch utiliza indistintamente los términos "panel ciudadano" y "asamblea ciudadana", propone un diseño institucional orientado a mejorar la representatividad, inclusión de minorías y calidad deliberativa. Para ampliar la diversidad de perspectivas y acercarse a una representación de la población, la asamblea debe contar idealmente con al menos 150 ciudadanos (siguiendo el umbral mínimo propuesto por Hélène Landemore, frente a estimaciones mayores como las de Alexander Guerrero de entre 300 y 450 miembros), seleccionados mediante muestreo aleatorio estratificado. Con todo, Birch reconoce un reto práctico de diseño institucional: incluso las empresas demoscópicas que operan con muestras de al menos 1.000 personas deben reponderar sus datos porque la participación voluntaria tiende a infrarrepresentar a jóvenes y votantes de clase trabajadora, un ajuste que puede implicar decisiones metodológicas y valorativas. Para favorecer el diálogo horizontal, en la fase de deliberación activa el pleno propuesto se divide en subgrupos de entre 10 y 25 participantes.
+
+Un elemento innovador del diseño es el mecanismo de cooptación de representantes: antes de deliberar sobre las pruebas PARC, el propio panel decide si debe incorporar nuevos miembros capaces de hablar en nombre de grupos afectados que no pueden participar por sí mismos o que quedarían subrepresentados. En el caso de pacientes con trastornos de la conciencia, esto permite cooptar a familiares o a pacientes recuperados; por extensión, Birch propone que los paneles puedan cooptar representantes de los intereses de animales no humanos o, en el futuro, de sistemas de inteligencia artificial.
+
+El ejemplo de procedimiento deliberativo (figura 8.2 de la obra), entendido como diseño ideal y adaptable, se despliega en cuatro etapas temporales secuenciales:
+
+1. **Antes de la reunión — Consulta abierta y constitución del panel:** Se realiza una consulta pública abierta sobre una lista inicial de opciones políticas viables, se consolida la lista corta definitiva y se conforma la asamblea de aproximadamente 150 ciudadanos mediante muestreo aleatorio estratificado.
+2. **Día 1 — Audiencias y decisión de cooptación:** El panel escucha las exposiciones de expertos relevantes (en ciencia, derecho y ética) y de partes interesadas (stakeholders), y decide si cooptar nuevos miembros que representen a grupos afectados en cada grupo deliberativo.
+3. **Días 2 a 4 — Deliberación y votación secuencial sobre las pruebas PARC:** Divididos en subgrupos, los participantes deliberan y votan sucesivamente las cuatro pruebas: primero la permisibilidad en principio (Prueba 1), luego la adecuación (Prueba 2), después la necesidad razonable (Prueba 3) y finalmente la consistencia (Prueba 4).
+4. **Días 5 y 6 — Redacción y aprobación final:** Un secretariado redacta las recomendaciones finales a partir de los resultados de las pruebas; en el cierre del proceso, el panel debate y vota el documento definitivo de recomendaciones por consenso o mayoría.
+
+#### 3.3.3. Encaje con la democracia representativa y el "filósofo como proponente"
+
+Birch delimita cuidadosamente la autoridad de estas asambleas para evitar objeciones antidemocráticas. Las asambleas ciudadanas no deben sustituir al parlamento ni obligar a aprobar medidas radicales ajenas a cualquier consenso social —como una ley que impusiera el veganismo obligatorio—. Más bien, operan dentro de un consenso superpuesto ya existente (la conveniencia de proteger proporcionalmente a los candidatos a la sintiencia). Los representantes electos tienen buenas razones para deferir a las recomendaciones de una asamblea ciudadana siempre que estas sean compatibles con los compromisos políticos centrales del gobierno; si una recomendación contradice frontalmente la plataforma electoral de un gobierno electo, Birch plantea que un referendo podría contribuir a resolver ese conflicto profundo de valores.
+
+Este giro institucional transforma también el papel del teórico moral y del científico. Inspirándose en Philip Kitcher, Birch abandona la figura tradicional del "filósofo como sabio" (philosopher-as-sage) —que pretende deducir verdades normativas definitivas desde un pedestal— para asumir el rol más modesto del "filósofo como proponente" (philosopher-as-proposer), y rechaza explícitamente el papel de "zar de la sintiencia". Ningún experto debe esperar que sus propuestas se conviertan en ley sin debate público; su función consiste en articular opciones plausiblemente proporcionadas para someterlas al juicio democrático de la ciudadanía. Queda abierta, sin embargo, una cuestión práctica apremiante: qué deben hacer las instituciones científicas y tecnológicas mientras el Estado tarda años o décadas en convocar estos procesos.
+
+### 3.4. Gobernanza a menor escala y políticas privadas
+
+Aunque el Estado constituye el agente ideal para convocar asambleas ciudadanas de 150 miembros, la realidad institucional muestra que la innovación científica y tecnológica suele avanzar décadas por delante de la legislación estatal. En la sección 8.4 de The Edge of Sentience, Birch aborda qué pueden hacer las organizaciones de menor escala —universidades, agencias de financiación, comités de ética independientes o empresas tecnológicas— para no permanecer inactivas mientras esperan una reforma legal.
+
+Para estos contextos subestatales, el autor propone tres vías de implementación no ideal que preservan la lógica del marco precautorio y del análisis PARC:
+
+* **Paneles ciudadanos a escala organizacional:** Instituciones como universidades, organismos financiadores o consejos de bioética independientes pueden organizar sus propios paneles ciudadanos para orientar su normativa interna —por ejemplo, en torno a la investigación con organoides neurales—. Para mantener la legitimidad, estos ejercicios deben aspirar a la transparencia y someter igualmente a consulta abierta la lista inicial de opciones, escalando experiencias previas como los diálogos públicos del Nuffield Council on Bioethics.
+* **Aplicación de las pruebas PARC en comités mixtos con miembros legos:** Organizaciones sin recursos para convocar una asamblea completa pueden integrar las pruebas PARC en comités éticos reducidos que incluyan ciudadanos ordinarios. Birch cita el caso de los Animal Welfare Ethical Review Boards (AWERBs) en el Reino Unido, donde los miembros legos suelen sentirse marginados por los especialistas y dudan de cuál es su función. Estructurar la discusión en torno a las cuatro preguntas evaluativas de PARC busca dar a los miembros legos una participación efectiva frente a los expertos, pues nadie posee autoridad privilegiada sobre qué riesgos son moralmente aceptables.
+* **Deliberación vicaria o reflexión individual guiada:** En última instancia, cuando ni siquiera es posible reunir un comité mixto, un pequeño grupo o un investigador individual puede aproximar el procedimiento preguntándose rigurosamente si sus decisiones de diseño o experimentación podrían justificarse públicamente ante un panel inclusivo que aplicara las pruebas PARC completas.
+
+### 3.5. Aplicaciones sectoriales y el Principio de Anticipación (Run-Ahead Principle)
+
+La versatilidad del marco de Birch se comprueba al observar cómo traduce sus principios generales en propuestas concretas —siempre ofrecidas para debate democrático, nunca como decretos— en los principales frentes de las partes III–V del libro. En todos ellos, la lógica precautoria busca cerrar la brecha entre la velocidad de la innovación técnica y la lentitud de la respuesta regulatoria.
+
+En el ámbito de la inteligencia artificial, esta brecha adquiere una urgencia particular debido a la opacidad de los modelos de lenguaje grandes (LLM), al problema del gaming (la capacidad de un sistema entrenado con corpus humanos para reproducir señales conductuales asociadas a la sintiencia sin que ello demuestre la propiedad evaluada, lo que motiva la búsqueda de marcadores computacionales profundos) y a la posibilidad hipotética de que avances comerciales poco transparentes produzcan sintiencia artificial de forma imprevista; Birch recurre a la historia del Proyecto Manhattan para ilustrar el riesgo de sorpresa tecnológica. Para contrarrestar este peligro, Birch formula en el capítulo 17 el Principio de Anticipación (Run-Ahead Principle, Propuesta 25):
+
+Propuesta 25 (Run-Ahead Principle): En cualquier momento dado, las medidas para regular el desarrollo de la IA sintiente deben adelantarse a lo que sería proporcionado respecto a los riesgos planteados por la tecnología actual, considerando también los riesgos de trayectorias futuras creíbles.
+
+Este principio permite evaluar democráticamente mediante las pruebas PARC medidas tan variadas como las moratorias propuestas por Thomas Metzinger (para evitar una "explosión de sufrimiento") o el esquema de un régimen de licencias y códigos de buenas prácticas con medidas de transparencia planteado por Birch (Propuesta 26) para cualquier empresa cuyo trabajo conlleve incluso un riesgo pequeño de generar candidatos a la sintiencia.
+
+En la siguiente comparación, los estatus y medidas corresponden a propuestas del libro en 2024, no a diagnósticos clínicos, derechos jurídicos actuales ni obligaciones vigentes.
+
+**A. Trastornos prolongados de la conciencia**
+
+- **Estatus:** principio de consideración precautoria de la sintiencia (cap. 9; caso de Kate Bainbridge).
+- **Medida:** propuestas 1 y 2, que discuten cómo prevenir riesgos de sufrimiento y considerar el bienestar en decisiones clínicas.
+- **Gobernanza:** revisión de protocolos y participación de personas afectadas y sus representantes. La candidatura no sustituye la valoración clínica especializada.
+
+**B. Organoides neurales humanos**
+
+- **Estatus:** candidatos si desarrollan o inervan un tronco encefálico funcional, o su equivalente.
+- **Medida:** regla del tronco encefálico y restricciones focalizadas como posibles respuestas (propuestas 12–13); revisión ética cuando proceda (propuesta 14).
+- **Gobernanza:** comités de ética y paneles públicos de instituciones científicas o financiadoras.
+
+**C. Invertebrados**
+
+- **Estatus:** ciertos cefalópodos, crustáceos decápodos e insectos adultos son candidatos según el marco; otros grupos y fases son prioridades de investigación (véase §2.3.3).
+- **Medida:** debatir precauciones y licencias para nuevas formas de cría industrial, de acuerdo con su riesgo de sufrimiento.
+- **Gobernanza:** códigos de buenas prácticas, investigación de bienestar y posible condicionamiento de licencias. No se atribuye vigencia jurídica a estas propuestas.
+
+**D. Inteligencia artificial avanzada**
+
+- **Estatus:** explorar marcadores computacionales profundos ante el problema del *gaming*, sin equiparar el comportamiento a una prueba de sintiencia.
+- **Medida:** propuestas 23–26, incluidas la anticipación de trayectorias creíbles y licencias y estándares de buenas prácticas.
+- **Gobernanza:** debate público mediante PARC y revisión de decisiones privadas de los laboratorios y empresas tecnológicas.
+
+En conjunto, la propuesta de Birch desplaza el foco desde la búsqueda de certezas metafísicas que pueden no estar disponibles hacia el diseño de instituciones democráticas capaces de gestionar el riesgo moral de manera proporcional, transparente y revisable.
+
+**Conexión con AI Alignment [J]:** la evaluación de seguridad suele preguntar si un sistema cumple las metas y restricciones humanas. AI Welfare añade otra dimensión: qué riesgos podrían recaer sobre el propio sistema si existieran razones suficientes para considerar su posible sintiencia. El marco PARC ofrece un procedimiento de deliberación sobre medidas propuestas; no constituye una técnica de entrenamiento ni una prueba de conciencia.
+
+<p class="study-note">[B/N] Birch (2024), caps. 6–8, 17 y propuestas 25–26. Véanse <a href="https://academic.oup.com/book/57949/chapter/475704182">Involving the Public</a> y <a href="https://academic.oup.com/book/57949/chapter/475704301">Debating Proportionality</a>. Las escalas de población y cronogramas son recomendaciones de diseño, no garantías estadísticas ni exigencias legales.</p>
+
+### 3.6. Cuestiones de síntesis para ensayo y debate
+
+1. **Tensión entre certeza científica y acción ética:** Analiza cómo el concepto de candidato a la sintiencia resuelve el problema de la parálisis decisoria sin caer en una atribución indiscriminada de conciencia. ¿Por qué afirma Birch que exigir certeza o alta probabilidad de sintiencia equivaldría a legitimar la imprudencia?
+2. **Tecnocracia frente a democracia deliberativa:** Compara la "tiranía de los valores expertos" con el temor al "lavado de pericia" (expertise laundering). ¿De qué manera la división del trabajo implícita en las pruebas PARC neutraliza ambos riesgos simultáneamente?
+3. **Límites del análisis coste-beneficio:** Explica por qué Birch rechaza reducir la proporcionalidad a un cálculo económico coste-beneficio. Desarrolla un escenario aplicado (en organoides neurales, granjas de insectos o modelos de lenguaje) recorriendo secuencialmente las cuatro pruebas PARC.
+4. **Legitimidad de las asambleas ciudadanas:** Evalúa el encaje institucional entre paneles ciudadanos, parlamentos electos y referendos en la propuesta de Birch. ¿En qué circunstancias resulta legítimo que un gobierno electo defiera ante un panel ciudadano y cuándo debería prevalecer un referendo?
+5. **Regulación privada y anticipatoria en IA:** Discute cómo pueden combinarse las vías de gobernanza a menor escala (sección 3.4) con el Principio de Anticipación y los esquemas de licenciamiento obligatorio (sección 3.5) para evitar que las decisiones sobre sintiencia artificial queden confinadas a las juntas directivas de las empresas tecnológicas.
+
+<details class="study-details" markdown="block">
+<summary>Glosario de términos clave</summary>
+
+**Actividad defendible / indefendible (*defensible / indefensible activity*)**. Distinción del marco de Birch que separa aquellas prácticas humanas que pueden justificarse desde al menos una perspectiva ética dentro de la zona de desacuerdo razonable (defendibles, sujetas a debate sobre proporcionalidad) de aquellas que ninguna ética razonable avalaría (indefendibles, cuyo sufrimiento asociado es siempre gratuito).
+
+**Adecuación (*Adequacy*)**. Segunda prueba del marco PARC. Exige que una medida reduzca el riesgo a un nivel socialmente aceptable o, si ello es inalcanzable, alcance la máxima reducción posible entre las opciones permisibles en principio.
+
+**Asambleas ciudadanas (*citizens’ assemblies*)**. Grupos de personas seleccionadas para deliberar sobre cuestiones públicas tras recibir información y escuchar diferentes perspectivas.
+
+**Candidato a la sintiencia (*Sentience candidate*)**. Sistema para el cual existe una base empírica que implica una posibilidad realista de sintiencia —imposible de ignorar responsablemente en decisiones políticas— y que permite identificar riesgos de bienestar y diseñar precauciones.
+
+**Consistencia (*Consistency*)**. Cuarta prueba del marco PARC. Evalúa si una respuesta regulatoria es conciliable con el tratamiento de otros riesgos comparables y con los nuevos riesgos creados por la propia medida.
+
+**Cooptación (*co-option*)**. Mecanismo mediante el cual un panel ciudadano incorpora miembros adicionales para asegurar que intereses de grupos vulnerables, incapacitados o no votantes (como pacientes con trastornos de la conciencia, animales o futuras IA) cuenten con voz en cada grupo deliberativo.
+
+**Deliberación democrática (*democratic deliberation*)**. Proceso de evaluación de opciones y razones mediante discusión informada e inclusiva.
+
+**Derechos absolutos, no derogables y cualificados (*absolute, non-derogable and qualified rights*)**. Distinciones jurídicas relevantes para la prueba de permisibilidad. No derogabilidad y carácter absoluto no son equivalentes en todos los casos; determinadas libertades admiten limitaciones conforme a las condiciones jurídicas aplicables.
+
+**Filósofo como proponente (*Philosopher-as-proposer*)**. Concepción inspirada en Philip Kitcher que sustituye al "filósofo como sabio": el experto formula propuestas plausibles para estimular el debate público, sin pretender dictar el resultado de los procesos democráticos.
+
+**Imprudencia (*Recklessness*) y negligencia (*Negligence*)**. Modos no intencionales de causar sufrimiento gratuito. La negligencia implica ignorar la posibilidad realista de sufrimiento por desconocer la evidencia; la imprudencia implica conocer esa posibilidad y omitir medidas proporcionadas.
+
+**Juicio mixto (*mixed judgement*)**. Evaluación que combina componentes fácticos y valorativos.
+
+**Justificación ascendente (*bottom-up justification*)**. Construcción de un argumento normativo desde deberes y problemas específicos, en vez de deducirlo de un principio universal previo.
+
+**Lavado de pericia (*Expertise laundering*)**. Objeción según la cual los paneles ciudadanos se limitarían a ratificar acríticamente las preferencias de los expertos que los asesoran.
+
+**Licenciamiento (*licensing*)**. Esquema propuesto para condicionar determinadas actividades a autorizaciones, requisitos y obligaciones de supervisión.
+
+**Moratoria (*moratorium*)**. Suspensión temporal de una actividad mientras se examinan sus riesgos o las condiciones de su reanudación.
+
+**Muestreo aleatorio estratificado (*stratified random sampling*)**. Selección aleatoria dentro de subgrupos definidos de una población; no elimina por sí sola el sesgo de participación.
+
+**Necesidad razonable (*Reasonable necessity*)**. Tercera prueba del marco PARC. Prohíbe imponer costes, daños o restricciones de derechos que excedan lo necesario para alcanzar la adecuación, exigiendo minimizar los costes inevitables.
+
+**Pensamiento grupal (*groupthink*)**. Tendencia a reducir el examen crítico de alternativas por presión hacia el consenso.
+
+**Permisibilidad en principio (*Permissibility-in-principle*)**. Primera prueba del marco PARC. Filtra opciones incompatibles con derechos humanos absolutos o con los valores morales compartidos de la sociedad.
+
+**Principio de Anticipación (*Run-Ahead Principle*)**. Regla propuesta para la inteligencia artificial (Propuesta 25) según la cual la regulación debe adelantarse a los riesgos de la tecnología actual, incorporando las trayectorias futuras creíbles.
+
+**Prioridad de investigación (*Investigation priority*)**. Estatus asignado a un sistema que aún no reúne la evidencia suficiente para ser candidato a la sintiencia, pero respecto del cual nuevas investigaciones podrían elevarlo a esa categoría y existen actividades humanas que implican riesgos potenciales de bienestar.
+
+**Problema de la manipulación de criterios (*gaming problem*)**. Riesgo de que un sistema de IA (o su diseñador) aprenda implícita o explícitamente a reproducir señales conductuales asociadas con criterios de sintiencia sin que ello demuestre la capacidad subyacente; motiva la búsqueda de indicadores más fiables.
+
+**Proporcionalidad (*proportionality*)**. Criterio normativo central que exige ajustar las precauciones a la magnitud de los riesgos identificados mediante deliberación democrática, evitando tanto la inacción negligente como las restricciones arbitrarias o excesivas.
+
+**Pruebas PARC (*PARC tests*)**. Acrónimo de las cuatro pruebas pragmáticas y secuenciales de proporcionalidad: Permisibilidad en principio, Adecuación, Necesidad razonable y Consistencia.
+
+**Riesgo residual (*residual risk*)**. Riesgo que permanece tras aplicar una medida de prevención o mitigación.
+
+**Sufrimiento gratuito (*gratuitous suffering*)**. Sufrimiento causado en el curso de una actividad indefendible o derivado de precauciones insuficientes respecto a lo que resulta proporcionado en una actividad defendible.
+
+**Tiranía de los valores expertos (*tyranny of expert values*)**. Situación en la que las preferencias morales de asesores técnicos o científicos determinan decisiones políticas sin haber sido sometidas al escrutinio de un proceso democrático representativo.
+
+</details>
+
+<p class="study-note">Fuente primaria: Birch, J. (2024). <em>The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI</em>. Oxford University Press. <a href="https://doi.org/10.1093/9780191966729.001.0001">DOI: 10.1093/9780191966729.001.0001</a>. Las cuestiones de síntesis y las conexiones aplicadas son material de estudio, no citas literales del autor.</p>
 
 ---
 
