@@ -8,16 +8,9 @@ orden: 4
 tags: [AI Welfare,tiempo, simulación, ética, conciencia]
 image: /assets/images/el-creador-ausente.svg
 ---
-
-# Sintiencia, incertidumbre y precaución
-
-*Cuaderno de estudio y divulgación técnica · JOURNAL. — Ética, IA y Sociedad*
-
 **Eva Navas · EVANAVAS.DEV — Creative Data & AI Lab**  
 Inicio: 27 de diciembre de 2026  
 Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
-
-> Utilizar la inteligencia artificial para aprender inteligencia artificial y comprender la inteligencia artificial.
 
 ## 00. Ficha de lectura y metodología
 
