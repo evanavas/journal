@@ -11,7 +11,7 @@ permalink: /articulos/el-creador-ausente/
 ---
 **Eva Navas — Creative Data & AI Lab**  
 Inicio: 27 de diciembre de 2026  
-Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
+Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria{: .study-meta}
 
 <details class="study-details" markdown="block">
 <summary>Ficha de lectura y metodología</summary>
@@ -68,7 +68,8 @@ Comprender los conceptos que permiten estudiar el bienestar de la inteligencia a
 | Moral status | Estatus moral | Condición por la cual una entidad merece consideración ética directa. |
 | Moral patienthood | Condición de paciente moral | Posibilidad de que una entidad sea beneficiada o perjudicada de una manera moralmente relevante. |
 
-[B: cap. 2 y resumen del marco] · Las definiciones generales sirven como vocabulario de trabajo; su alcance varía según la teoría.
+[B: cap. 2 y resumen del marco] · Las definiciones generales sirven como vocabulario de trabajo; su alcance varía según la teoría.[B: cap. 2 y resumen del marco].
+{: .source-note}
 
 ### 1.2. Sintiencia no es inteligencia
 
