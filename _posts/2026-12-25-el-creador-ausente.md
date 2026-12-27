@@ -8,7 +8,7 @@ orden: 4
 tags: [AI Welfare,tiempo, simulación, ética, conciencia]
 image: /assets/images/el-creador-ausente.svg
 ---
-**Eva Navas · EVANAVAS.DEV — Creative Data & AI Lab**  
+**Eva Navas — Creative Data & AI Lab**  
 Inicio: 27 de diciembre de 2026  
 Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
 
@@ -288,6 +288,4 @@ Ejemplo de referencia interna opcional: Navas, E. (2026). *AI Welfare 01 — Sin
 | 27/12/2026 | Compilación y revisión inicial | Birch, índice, resumen de propuestas y marco PARC | Revisión parcial |
 | | | | |
 
-### Apuntes personales, preguntas y conexiones pendientes
 
-*Espacio libre para nuevas lecturas, ideas y enlaces. Sin ejercicios obligatorios.*
