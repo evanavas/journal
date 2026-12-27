@@ -24,14 +24,16 @@ a:focus-visible { outline: 2px solid var(--lacre); outline-offset: 4px; }
 .brand span { color: var(--lacre); }
 .lab, .meta, footer, figcaption { font: .8rem/1.55 var(--sans); color: var(--muted); }
 .lab { text-decoration: none; }
-main { padding: 40px 0 48px; }
+main { padding: 16px 0 48px; }
+.article-header .meta { margin: 0; }
+.article-header h1 { margin: .2em 0; }
 main > p, article > p, article > ul, article > ol, article > blockquote, article > h2, article > h3, article > .article-header { max-width: 68ch; }
 h1, h2, h3 { line-height: 1.18; font-weight: 600; color: var(--accent); }
 h1 { font-size: clamp(2rem, 5.5vw, 3.1rem); margin: .25em 0; letter-spacing: -.015em; }
 h2 { font-size: 1.55rem; margin-top: 2.2em; }
 h3 { font-size: 1.2rem; margin-top: 1.8em; }
-.deck { color: var(--muted); font-size: 1.2rem; line-height: 1.5; font-style: italic; }
-.lamina { margin: 2.5rem 0; }
+.deck { margin: .5rem 0 0; color: var(--muted); font-size: 1.2rem; line-height: 1.5; font-style: italic; }
+.lamina { margin: 1rem 0 1.5rem; }
 .lamina img { display: block; width: 100%; }
 figcaption { margin-top: .7rem; max-width: 70ch; }
 blockquote { border-left: 3px solid var(--lacre); padding-left: 1.1rem; margin: 1.8rem 0; }
