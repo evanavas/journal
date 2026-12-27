@@ -7,7 +7,7 @@ tipo: "Cuaderno de estudio"
 orden: 4
 tags: [AI Welfare,tiempo, simulación, ética, conciencia]
 image: /assets/images/ficha-edge-of-sentience.png
-permalink: /articulos/the-edge-of-sentience/
+permalink: /articulos/el-creador-ausente/
 ---
 **Eva Navas — Creative Data & AI Lab**  
 Inicio: 27 de diciembre de 2026  
