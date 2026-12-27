@@ -7,6 +7,12 @@ layout: default
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="deck">{{ page.description | escape }}</p>{% endif %}
   </header>
+    {% if page.image %}
+    <figure class="lamina">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" width="1200" height="900">
+      {% if page.figura %}<figcaption>{{ page.figura | escape }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
   {{ content }}
   <p class="back"><a href="{{ '/' | relative_url }}">← Todas las entradas</a></p>
 </article>
