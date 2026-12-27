@@ -13,8 +13,8 @@ permalink: /articulos/el-creador-ausente/
 Inicio: 27 de diciembre de 2026  
 Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
 
-
-## Ficha de lectura y metodología
+<details class="study-details" markdown="block">
+<summary>Ficha de lectura y metodología</summary>
 
 **Obra:** Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press.  
 **DOI:** [10.1093/9780191966729.001.0001](https://doi.org/10.1093/9780191966729.001.0001)  
@@ -49,6 +49,7 @@ Comprender los conceptos que permiten estudiar el bienestar de la inteligencia a
 | Revisión de propuestas | [B], resumen inicial, pp. 1–6 |
 
 ---
+</details>
 
 ## 1. Fundamentos de la sintiencia
 
@@ -261,7 +262,8 @@ Si hipotéticamente hubiera evidencia más sólida de experiencia subjetiva, ¿c
 
 ---
 
-## Referencias bibliográficas
+<details class="study-details" markdown="block">
+<summary>Referencias y lecturas complementarias</summary>
 
 ### Fuente primaria
 
@@ -282,6 +284,8 @@ Si hipotéticamente hubiera evidencia más sólida de experiencia subjetiva, ¿c
 Para una afirmación que provenga de Birch, citar directamente a **Birch (2024, cap. X)** y añadir la página cuando se haya comprobado. No citar el cuaderno como sustituto de la fuente. Para una reflexión propia, indicar que se trata de una interpretación de JOURNAL. basada en la lectura.
 
 Ejemplo de referencia interna opcional: Navas, E. (2026). *AI Welfare 01 — Sintiencia, incertidumbre y precaución* (v. 0.1, cuaderno personal de estudio). Esta referencia documenta el proceso de aprendizaje, no las afirmaciones originales de Birch.
+
+</details>
 
 ### Registro de ampliaciones
 
