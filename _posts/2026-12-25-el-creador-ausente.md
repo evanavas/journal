@@ -1,6 +1,6 @@
 ---
 title: "¿Qué significa sentir? Fundamentos del bienestar artificial"
-description: "Sintiencia, conciencia, incertidumbre moral y principio de precaución. Un cuaderno de estudio a partir de The Edge of Sentience, de Jonathan Birch."
+description: "Sintiencia, conciencia, incertidumbre moral y principio de precaución. Un cuaderno de estudio a partir de The Edge of Sentience, de **Jonathan Birch**."
 date: 2026-12-25 12:00:00 +0100
 series: "AI Welfare"
 tipo: "Cuaderno de estudio"
