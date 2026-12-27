@@ -3,17 +3,16 @@ title: "The Edge of Sentience, de Jonathan Birch"
 description: "Cuaderno de estudio basado en The Edge of Sentience, de Jonathan Birch."
 date: 2026-12-25 12:00:00 +0100
 series: "AI Welfare"
-tipo: "Experimento mental"
+tipo: "Cuaderno de estudio"
 orden: 4
 tags: [AI Welfare,tiempo, simulación, ética, conciencia]
-image: /assets/images/el-creador-ausente.svg
+image: /assets/images/ficha-edge-of-sentience.png
+permalink: /articulos/the-edge-of-sentience/
 ---
 **Eva Navas — Creative Data & AI Lab**  
 Inicio: 27 de diciembre de 2026  
 Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
 
-
-<img width="524" height="151" alt="image" src="https://github.com/user-attachments/assets/0f66ee8d-c6a3-4bcb-afcc-01aea4f73b9c" />
 
 ## 00. Ficha de lectura y metodología
 
