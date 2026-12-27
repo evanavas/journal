@@ -9,7 +9,7 @@ tags: [AI Welfare,tiempo, simulación, ética, conciencia]
 image: /assets/images/el-creador-ausente.svg
 ---
 
-# AI Welfare 01 — Sintiencia, incertidumbre y precaución
+# Sintiencia, incertidumbre y precaución
 
 *Cuaderno de estudio y divulgación técnica · JOURNAL. — Ética, IA y Sociedad*
 
