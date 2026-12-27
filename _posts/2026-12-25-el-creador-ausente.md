@@ -11,7 +11,8 @@ permalink: /articulos/el-creador-ausente/
 ---
 **Eva Navas — Creative Data & AI Lab**  
 Inicio: 27 de diciembre de 2026  
-Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria{: .study-meta}
+Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
+{: .study-meta}
 
 <details class="study-details" markdown="block">
 <summary>Ficha de lectura y metodología</summary>
