@@ -49,7 +49,7 @@ Comprender los conceptos que permiten estudiar el bienestar de la inteligencia a
 | Revisión de propuestas | [B], resumen inicial, pp. 1–6 |
 
 ---
-
+# Sintiencia, incertidumbre y precaución
 ## 1. Fundamentos: ¿qué significa sentir?
 
 ### 1.1. Glosario básico
