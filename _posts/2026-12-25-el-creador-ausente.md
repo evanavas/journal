@@ -328,40 +328,246 @@ Preguntas y respuestas orientativas generadas durante el trabajo con NotebookLM,
 
 ## 2. Incertidumbre sobre la sintiencia
 
-### 2.1. Niveles de incertidumbre
+El debate contemporáneo sobre la sintiencia —entendida en su sentido restringido como la capacidad de tener experiencias fenoménicas con valencia, es decir, estados conscientes que se sienten bien o mal para el sujeto— enfrenta una paradoja estructural. Nuestras decisiones clínicas, agroindustriales, científicas y tecnológicas afectan potencialmente a una enorme diversidad de entidades cuya vida interior no podemos observar de forma directa: pacientes con trastornos prolongados de la conciencia, fetos humanos en desarrollo, organoides neurales cultivados en laboratorio, invertebrados y arquitecturas avanzadas de inteligencia artificial. Sin embargo, las ciencias de la mente y la neurobiología carecen de un método concluyente para zanjar qué sistemas poseen esa capacidad.
 
-1. **Empírica o epistemológica:** desconocemos si determinado sistema siente.
-2. **Teórica:** no existe una explicación única aceptada de las condiciones necesarias para sentir.
-3. **Moral y normativa:** incluso con evidencia compartida, cabe discrepar acerca de qué obligaciones tenemos.
+Este segundo bloque examina cómo gestionar racional y éticamente esa falta de certeza a partir del marco desarrollado por Jonathan Birch en The Edge of Sentience (2024). En el apartado 2.1 se desglosan los niveles de incertidumbre epistémica, metafísica y metodológica que impiden obtener pruebas definitivas. En el apartado 2.2 se cartografía el desacuerdo científico contemporáneo dentro de una «zona de desacuerdo razonable», articulando el espectro de posibilidades realistas R1–R5. Finalmente, en el apartado 2.3 se analiza la transición desde la teoría incierta hacia la acción proporcional mediante el concepto puente de candidatura a sintiencia, los criterios operativos de evaluación y su aplicación a casos límite, incluyendo el desafío específico del gaming en la inteligencia artificial.
 
-La ausencia de confirmación no equivale a una demostración de inexistencia, pero tampoco obliga a considerar ambas posibilidades igualmente probables. Las creencias deben ajustarse a la evidencia disponible.
+*Nota documental [N]:* síntesis de trabajo facilitada por NotebookLM, reorganizada y ampliada para el Journal. Se han contrastado el marco de candidatura, la figura 6.2 y los ocho criterios LSE (2021). Los detalles experimentales y las atribuciones restantes quedan sujetos a revisión de las fuentes primarias.
 
-### 2.2. Desacuerdo científico
+### 2.1. Niveles de incertidumbre: del problema difícil a la opacidad metodológica
 
-Birch propone un mapa de posiciones sobre los requisitos neurales de la sintiencia. El propósito es delimitar alternativas científicamente defendibles, no proclamar que todas sean verdaderas. [B: cap. 6, fig. 6.2]
+La incertidumbre en torno a los límites de la sintiencia no es un déficit pasajero de datos que pueda resolverse simplemente acumulando más mediciones empíricas. Como documenta Birch en The Edge of Sentience, se trata de una incertidumbre estratificada en múltiples niveles que afectan simultáneamente a la metafísica, a la arquitectura funcional, a la neurobiología y a la ética normativa.
 
-| Posición | Requisito planteado (síntesis) |
+#### 2.1.1. La arquitectura multinivel de la incertidumbre y la ilusión de la certeza
+
+Para comprender por qué las disputas sobre la sintiencia permanecen abiertas incluso en organismos intensamente estudiados, es necesario distinguir entre la certeza absoluta, como la que ofrecen ciertas demostraciones formales bajo sus supuestos, y la resolución científica concluyente, entendida como el establecimiento de un consenso científico tan sólido que vuelve irrazonable seguir negando un hecho (como ocurre, por ejemplo, al evaluar la precisión de un algoritmo de cribado oncológico). En el borde de la sintiencia, la ciencia no solo carece de certeza absoluta, sino también de una ruta clara hacia una resolución concluyente a corto plazo, debido a que las incógnitas operan en cuatro planos superpuestos:
+
+* **Incertidumbre metafísica:** No existe acuerdo sobre la relación fundamental entre los procesos físicos y la experiencia subjetiva. Dentro de las posturas coherentes coexisten el materialismo (de un solo tipo o de múltiples tipos), el monismo russelliano, el dualismo (interaccionista o epifenomenista) y propuestas como la Teoría de la Información Integrada (IIT) en su versión fundamental, además de debates sobre la escala relevante de organización funcional o la necesidad de corporeidad real frente a la virtual.
+* **Incertidumbre funcional y computacional:** Incluso asumiendo un marco funcionalista, se ignora qué operaciones específicas —como un espacio de trabajo global, el monitoreo de la realidad perceptual o el procesamiento predictivo— son constitutivas de la experiencia valenciada y en qué medida pueden realizarse en sustratos no biológicos.
+* **Incertidumbre neurobiológica:** Persiste una profunda divergencia sobre qué estructuras cerebrales resultan necesarias o suficientes para la sintiencia en vertebrados e invertebrados, especialmente respecto al papel relativo de la corteza prefrontal granular, el neocórtex y las estructuras subcorticales del mesencéfalo.
+* **Incertidumbre ética:** Aun si se lograra un acuerdo científico completo sobre qué sistemas son sintientes, subsistiría el desacuerdo sobre el peso moral que debe otorgarse a la valencia frente a la agencia racional, la biodiversidad o el estatus de persona.
+
+Esta superposición de planos explica por qué la acumulación de evidencia empírica puede modificar las probabilidades que asignamos a distintas hipótesis sin que eso garantice una resolución definitiva del debate teórico.
+
+#### 2.1.2. Brecha explicativa, informes verbales y el problema de los confundidores
+
+En el plano filosófico, el núcleo de la incertidumbre remite al problema difícil de la conciencia (*hard problem*, David Chalmers) y a la brecha explicativa (*explanatory gap*, Joseph Levine), asociados a la pregunta por la experiencia fenoménica, una noción desarrollada en la filosofía de la mente por autores como Herbert Feigl y Ned Block. Thomas Nagel ilustró este abismo con el caso del murciélago que caza por ecolocalización: un observador humano podría conocer exhaustivamente todos los procesos neurofisiológicos del cerebro del murciélago mientras ecolocaliza y, aun así, seguir sin saber cómo es (what it is like) experimentar el mundo desde su perspectiva.
+
+A esta dificultad conceptual se suma un severo predicamento metodológico incluso dentro de la ciencia de la conciencia humana, particularmente en el estudio de la visión, que constituye su ámbito más maduro. La investigación suele apoyarse en el informe verbal voluntario como «estándar de oro» (gold standard) frente al cual se calibran otros indicadores. Sin embargo, este estándar presenta dos limitaciones metodológicas que complican las inferencias sobre la presencia o ausencia de experiencia consciente:
+
+1. **Incapacidad de probar la ausencia de conciencia:** El debate sobre la visión ciega (blindsight) ilustra por qué la falta de informe verbal no garantiza la ausencia de percepción consciente, ya que resulta metodológicamente difícil descartar explicaciones basadas en criterios de respuesta excesivamente conservadores por parte del sujeto.
+2. **El problema de los confundidores (confounders):** Incluso si se lograra aislar con total seguridad una vía visual que involucra conciencia frente a otra completamente inconsciente, persistiría una larga cadena causal entre el estímulo y la conducta. Si bien existe acuerdo en que la estimulación retiniana es un mero precursor y la emisión verbal es una mera consecuencia, no existe un método libre de controversia para determinar qué eslabones intermedios forman parte de la base neural constitutiva de la conciencia y cuáles son simples precursores o consecuencias adicionales.
+
+En suma, las diferencias entre el procesamiento consciente y el aparentemente inconsciente pueden aparecer en varios puntos de la cadena causal. No basta con detectar una diferencia neural para establecer que constituye la experiencia. [N: paráfrasis de estudio; no cita literal].
+
+Esta opacidad metodológica en el propio ser humano se agrava al cruzar la frontera hacia animales no humanos, tejidos cerebrales aislados o sistemas de inteligencia artificial que carecen de lenguaje o cuyo lenguaje puede desvincularse de cualquier vivencia interna. Comprender cómo se organiza el disenso científico que surge de esta incertidumbre es el paso previo indispensable para diseñar políticas públicas racionales.
+
+### 2.2. Desacuerdo científico: la zona de desacuerdo razonable y el metaconsenso R1–R5
+
+Reconocer que no existe consenso científico sobre el borde de la sintiencia no equivale a caer en un relativismo donde cualquier conjetura tenga el mismo peso práctico. La propuesta central de Birch consiste en delimitar el disenso legítimo y extraer de él una estructura operativa para la toma de decisiones.
+
+#### 2.2.1. Acotar el disenso: qué define a la zona de desacuerdo razonable
+
+Para evitar la parálisis institucional, es imprescindible distinguir entre el desacuerdo razonable y la especulación irrazonable. La «zona de desacuerdo razonable» es amplia —abarca diferencias científicas sobre mecanismos neurales, diferencias metafísicas sobre la dependencia del sustrato material (biológico frente a no biológico) y diferencias éticas sobre el valor moral de la sintiencia—, pero no es ilimitada.
+
+Una postura solo pertenece a esta zona si cumple tres condiciones mínimas: contar con evidencia positiva a favor del curso de acción recomendado, mantener apertura empírica para seguir la evidencia hacia donde conduzca y sostener valores dentro de un rango moralmente aceptable. Quedan fuera de esta zona, por tanto, las posturas dogmáticas impermeables a los datos o las propuestas moralmente aberrantes (como maximizar el sufrimiento animal), así como las hipótesis puramente especulativas sin respaldo empírico suficiente para fundar políticas públicas. Como ejemplos de hipótesis que Birch considera insuficientemente respaldadas para orientar decisiones prácticas en 2024, el extracto recoge el biopsiquismo —la tesis, defendida desde la tradición de la autopoiesis por autores como Lynn Margulis y Dorion Sagan, de que toda célula viva u organismo unicelular es consciente— o las versiones irrestrictas del panpsiquismo y de la IIT que permitirían atribuir experiencia a tejidos vivos sin sistema nervioso. Esta delimitación es práctica y revisable: no excluye debatir esas hipótesis ni implica haberlas refutado.
+
+#### 2.2.2. El gran cisma neurobiológico: modelos de dos sistemas frente a teorías del mesencéfalo
+
+Dentro de la zona de desacuerdo razonable, la fractura empírica más determinante enfrenta a dos grandes modelos sobre el sustrato cerebral de la experiencia valenciada en mamíferos y otros vertebrados:
+
+* **Modelos de «dos sistemas» (corteza-céntricos):** El extracto reúne bajo este contraste enfoques de Joseph LeDoux, Edmund Rolls, Kent Berridge y Piotr Winkielman, con diferencias entre sus propuestas. En las versiones más restrictivas se considera que los procesos subcorticales generan estados motivacionales y reacciones defensivas, de aproximación o de evitación que pueden operar sin experiencia consciente. Según los enfoques corticales más restrictivos, el sentimiento consciente requiere procesamiento cortical adicional. Birch recuerda que LeDoux ha matizado los requisitos para distintas clases de conciencia.
+* **Teorías centradas en el mesencéfalo (subcorticales):** Defendidas por Jaak Panksepp, Bjorn Merker, Mark Solms y, en distintos tramos de su obra, Antonio Damasio (quien combina el mesencéfalo con regiones corticales como la ínsula y la corteza somatosensorial). Postulan que mecanismos subcorticales integradores y evolutivamente antiguos situados en la parte superior del tronco encefálico —especialmente el colículo superior (SC) y la sustancia gris periacueductal (PAG)— bastan por sí solos para generar formas mínimas de conciencia y experiencia afectiva valenciada, registrando necesidades homeostáticas, regulando la activación (arousal) y sosteniendo ciclos de sueño-vigilia.
+
+Este cisma no significa, sin embargo, que cualquier región cerebral rica en neuronas sea candidata plausible a albergar la conciencia. El ejemplo del cerebelo ilustra cómo la evidencia empírica restringe eficazmente el desacuerdo: aunque el cerebelo (ubicado en el rombencéfalo) alberga aproximadamente 69 mil millones de neuronas frente a apenas 16 mil millones en la corteza cerebral, y participa activamente en el control motor y el modelado de errores de predicción sensorial, la existencia de personas con agenesia cerebelosa que conservan experiencia consciente cuestiona que esta estructura sea indispensable para sentir. Ello no significa que su ausencia no tenga consecuencias neurológicas o cognitivas. El número de neuronas, por sí solo, no determina la sede de la experiencia.
+
+#### 2.2.3. El metaconsenso científico sobre las posibilidades realistas (R1–R5)
+
+Si bien la comunidad científica no concuerda en una única teoría correcta, Birch propone buscar un metaconsenso de segundo orden: el reconocimiento compartido de qué posiciones teóricas constituyen posibilidades realistas que deben tomarse en serio en contextos prácticos dada la evidencia actual, y cómo se ordenan desde la más restrictiva hasta la más inclusiva. Las cinco posiciones se ordenan por el alcance de sus requisitos, no por grados de conciencia ni por probabilidades. La tabla resume el esquema.
+
+| Posición | Requisito neural propuesto |
 |---|---|
 | R1 | Corteza prefrontal granular. |
-| R2 | Neocorteza. |
-| R3 | Neocorteza o mecanismos funcionalmente comparables. |
+| R2 | Neocórtex. |
+| R3 | Neocórtex o mecanismos funcionalmente comparables. |
 | R4 | Mesencéfalo. |
 | R5 | Mesencéfalo o mecanismos funcionalmente comparables. |
 
-R1 es la posición relativamente menos inclusiva y R5 la más inclusiva de este intervalo. No se trata de una escala que mida grados de conciencia ni de una clasificación automática de sistemas artificiales.
+**Lectura de las cinco posiciones**
 
-**Nota de contraste:** el extracto inicial asignaba algunas teorías y autores a categorías distintas de las de la figura original y convertía requisitos en condiciones suficientes. Se ha corregido esa presentación. Para la discusión detallada de Rolls, LeDoux, Eccles, Dehaene, Lau, Lamme, Damasio, Merker, Panksepp, Barron y Klein hay que volver a los capítulos 5–6.
+- **R1 — la posición más restrictiva del intervalo.** Da especial importancia a mecanismos prefrontales característicos de los primates. Birch sitúa aquí a Rolls y menciona las variantes noética y autonoética de LeDoux, distinguiéndolas de su apertura a una conciencia anoética más extendida.
+- **R2 — requisitos neocorticales.** Permite considerar la sintiencia de otros mamíferos, sin exigir la organización prefrontal de los primates. En el análisis se discuten las neuronas piramidales de capa V y propuestas de Beck y Eccles, Hameroff, Aru y Key.
+- **R3 — funcionalismo con analogías corticales.** Si otros linajes implementan mecanismos equivalentes, no se excluye su sintiencia por carecer de neocórtex mamífero. En aves, el palio constituye un contexto relevante de comparación. Aquí se sitúan el espacio de trabajo global (Dehaene), el monitoreo de la realidad perceptual (Lau), el procesamiento recurrente (Lamme) y Humphrey.
+- **R4 — requisitos mesencefálicos.** Abre el marco a vertebrados no mamíferos y a mecanismos subcorticales. Damasio se sitúa aproximadamente entre R3 y R4 por integrar elementos corticales y mesencefálicos.
+- **R5 — analogías funcionales del mesencéfalo.** Permite estudiar mecanismos comparables en otros linajes, incluido el complejo central de los insectos. Birch sitúa las teorías de Merker, Panksepp y Solms entre R4 y R5, y relaciona variantes de R5 con Barron y Klein, Ginsburg y Jablonka, Feinberg y Mallatt y Tye.
 
-### 2.3. Candidatura a sintiencia
+El hecho de satisfacer un requisito anatómico propuesto no garantiza que el sistema sienta: estas posiciones especifican condiciones consideradas necesarias, no pruebas suficientes ni asignaciones automáticas a cada especie.
 
-| Categoría | Para qué sirve |
-|---|---|
-| Sentience candidate · Candidato a sintiencia | Hay indicios suficientemente serios para considerar riesgos de bienestar y evaluar medidas de precaución. |
-| Investigation priority · Prioridad de investigación | La evidencia todavía no alcanza ese umbral, pero aclararla podría cambiar decisiones sobre el trato al sistema. |
+<p class="study-note">[B] Birch (2024), cap. 6, sección 6.2 y figura 6.2 (p. 120). Referencia directa: <a href="https://academic.oup.com/book/57949/chapter/475704026">Converging on Precautions</a>.</p>
 
-Estas categorías orientan decisiones bajo incertidumbre; no certifican que una entidad sea consciente. [B: cap. 6; resumen inicial]
+Cualquier postura más restrictiva que R1 (como exigir capacidad desarrollada de lenguaje natural) o más inclusiva que R5 (como atribuir sintiencia a una médula espinal desconectada del tronco encefálico o a tejido muscular no nervioso) carece, según la evaluación de Birch en 2024, de respaldo empírico suficiente para guiar políticas públicas responsables. Al mismo tiempo, este metaconsenso es dinámico: nueva evidencia podría estrechar, ampliar o reestructurar el rango en el futuro.
 
-Birch plantea aplicaciones a animales adultos de distintos grupos, otros organismos y sistemas emergentes. Su propuesta distingue, por ejemplo, ciertos grupos de crustáceos decápodos e insectos adultos de grupos o fases cuya evidencia requiere mayor investigación. No conviene trasladar generalizaciones del extracto a todos los taxones.
+#### 2.2.4. El desacuerdo ético paralelo y la convergencia mínima
+
+En paralelo al debate científico, persiste un desacuerdo normativo profundo sobre qué fundamenta el estatus moral. Las tradiciones sentientistas (como el utilitarismo clásico de Jeremy Bentham, junto a otras perspectivas que conceden relevancia a la sintiencia, como el neokantismo de Christine Korsgaard o el enfoque de las capacidades de Martha Nussbaum) sitúan la capacidad de experimentar dolor y placer como eje de la consideración moral. Frente a ellas, el biocentrismo y el ecocentrismo extienden el valor moral a todos los seres vivos o a entidades ecológicas como la biodiversidad, mientras que las posturas centradas en la agencia o la racionalidad (como el kantismo ortodoxo) solo reconocen deberes indirectos hacia los seres no racionales. Por su parte, en diversas tradiciones religiosas aparecen deberes de cuidado o custodia (*stewardship*) y prácticas de no violencia (*ahimsa*). Estos ejemplos no agotan la diversidad interna de las tradiciones abrahámicas e indias.
+
+A pesar de esta diversidad irreductible, Birch busca una convergencia ética mínima pero operativa: el deber de evitar causar sufrimiento gratuito a los seres sintientes, ya sea de forma intencional o por imprudencia o negligencia. El sufrimiento no se considera gratuito si ocurre en el curso de una actividad moralmente defendible tras haber aplicado precauciones proporcionadas; en cambio, resulta gratuito si la actividad es indefendible o si las precauciones adoptadas son insuficientes. Articular este deber mínimo con el metaconsenso R1–R5 exige introducir categorías prácticas capaces de orientar la acción bajo incertidumbre.
+
+### 2.3. Candidatura a sintiencia: de la teoría incierta a la decisión proporcional
+
+Dado que ni el desacuerdo científico ni el ético desaparecerán pronto, se requiere un mecanismo institucional para traducir la incertidumbre teórica en decisiones prácticas sin caer en la arbitrariedad. Birch resuelve este paso desplazando la pregunta metafísica «¿es el sistema S indudablemente sintiente?» hacia una pregunta evaluable con la evidencia disponible: «¿es el sistema S un candidato a sintiencia, una prioridad de investigación o ninguno de los dos?».
+
+#### 2.3.1. Candidatos a sintiencia y prioridades de investigación como conceptos puente
+
+El marco precautorio articula dos conceptos puente diseñados para operar en la interfaz entre ciencia y política pública:
+
+* **Candidato a sintiencia (sentience candidate):** Un sistema S es un candidato a sintiencia si existe una base de evidencia que (a) implica una posibilidad realista de sintiencia en S que sería irresponsable ignorar al tomar decisiones políticas que afecten a S, y (b) es lo suficientemente rica como para permitir identificar riesgos de bienestar y diseñar y evaluar precauciones concretas.
+* **Prioridad de investigación (investigation priority):** Un sistema S es una prioridad de investigación si no alcanza todavía los requisitos de candidatura a sintiencia, pero (a) investigaciones adicionales podrían conducir plausiblemente a su reconocimiento como candidato a sintiencia y (b) S se ve afectado por actividades humanas de maneras que exigirían precauciones en caso de serlo.
+
+Calificar a un sistema como candidato a sintiencia no equivale a afirmar que su sintiencia sea cierta o altamente probable, ni constituye un ejercicio puramente neutral. Se trata de un juicio mixto (*mixed judgement*): combina un componente científico (informado, en el caso biológico, por el metaconsenso R1–R5) con un componente evaluativo (el umbral normativo de lo que resulta «irresponsable ignorar»). Cuando la evidencia es demasiado escasa para diseñar precauciones proporcionales, la respuesta responsable no es forzar la etiqueta de candidatura a ciegas, sino considerar si cumple las dos condiciones para ser prioridad de investigación y ampliar la base empírica.
+
+Sobre esta base se plantea el marco precautorio, cuya justificación es ascendente (*bottom-up*), a partir del deber de evitar sufrimientos innecesarios. Sus tres principios centrales son:
+
+1. **Principio marco 1 — evitar el sufrimiento gratuito.**
+2. **Principio marco 2 — considerar medidas de precaución proporcionadas ante riesgos para candidatos a la sintiencia.**
+3. **Principio marco 3 — deliberar sobre la proporcionalidad mediante procesos informados, democráticos e inclusivos.**
+
+El apartado 3 del cuaderno profundizará en estos principios y en su aplicación práctica.
+
+#### 2.3.2. Criterios operativos y enfoque theory-light
+
+Para evaluar la candidatura a sintiencia en organismos concretos sin quedar atrapados en una única teoría de la conciencia, el equipo liderado por Birch en la London School of Economics (LSE) en 2021 adoptó un enfoque «ligero en teoría» (theory-light). En lugar de exigir una prueba concluyente o comprometerse con un único modelo, este enfoque busca puntos de convergencia a lo largo de la zona de desacuerdo razonable —alineándose con teorías centradas en el mesencéfalo (Panksepp, Merker), el Espacio de Trabajo Global (Baars, Dehaene), los mapas multisensoriales (Feinberg y Mallatt) y el Aprendizaje Asociativo Ilimitado (Ginsburg y Jablonka)— para identificar marcadores que eleven la probabilidad de sintiencia ante cualquier observador abierto a esas teorías.
+
+Partiendo de los siete criterios propuestos originalmente por el Institute of Medical Ethics (IME) en 1991 —que exigían estructuras análogas a la corteza cerebral y receptores opioides específicos—, los criterios revisados de la LSE (compuestos por ocho criterios) eliminaron el sesgo mamífero-céntrico sustituyendo la referencia a «centros cerebrales superiores» por regiones integradoras multisensoriales y ampliando la modulación química más allá de los opioides. Los ocho criterios operativos son:
+
+1. **Nocicepción:** Posesión de receptores sensibles a estímulos nocivos.
+2. **Integración sensorial:** Presencia de regiones cerebrales integradoras capaces de combinar información de múltiples fuentes sensoriales.
+3. **Nocicepción integrada:** Existencia de vías neurales que conecten los nociceptores con dichas regiones integradoras.
+4. **Analgesia:** Modulación de la respuesta conductual ante estímulos nocivos mediante sistemas de neurotransmisores endógenos o fármacos (anestésicos locales, analgésicos como opioides, ansiolíticos o antidepresivos) coherente con la atenuación del dolor o el malestar.
+5. **Compensaciones motivacionales (motivational trade-offs):** Capacidad de ponderar el valor negativo de un estímulo nocivo frente a una oportunidad de recompensa, dando lugar a una toma de decisiones flexible guiada por un sistema central de evaluación.
+6. **Autoprotección flexible:** Conductas como el cuidado, protección, acicalamiento o frotamiento de heridas que sugieren la representación de la localización corporal del daño.
+7. **Aprendizaje asociativo complejo:** Capacidad de asociar estímulos nocivos con estímulos neutros o aprender nuevas formas de evitación mediante refuerzo, yendo más allá del condicionamiento clásico con solapamiento temporal simple (como ocurre en el condicionamiento de traza; el extracto remite a estudios de Greenwald y De Houwer sobre los límites del condicionamiento con estímulos subliminales y menciona intervalos de 17 milisegundos o menos; queda pendiente comprobar el alcance de esta cifra, que no debe tratarse como un límite universal del aprendizaje inconsciente).
+8. **Valoración del alivio del dolor:** Evidencia de que, al estar lesionado, el animal busca un compuesto potencialmente analgésico o anestésico, aprende a preferir un lugar donde puede acceder a él o prioriza ese alivio ante otras necesidades. [B: LSE, 2021, criterio 8].
+
+Ningún criterio aislado constituye una prueba concluyente de sintiencia; debe valorarse el conjunto de evidencias. Los umbrales de confianza se aplican al contexto del informe, no como una puntuación universal de conciencia.
+
+<p class="study-note">[B] Birch et al. (2021), <a href="https://www.lse.ac.uk/business/consulting/reports/review-of-the-evidence-of-sentiences-in-cephalopod-molluscs-and-decapod-crustaceans">Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans</a>, sección 1.6. El extracto inicial enumeraba siete de los ocho criterios: se ha completado el octavo a partir del informe.</p>
+
+Al mismo tiempo, Birch advierte en su Propuesta 17 («La sintiencia no es dolor») que centrarse exclusivamente en marcadores de dolor por razones pragmáticas puede dejar fuera a seres capaces de otras experiencias valenciadas. Por ello, evidencias de atención selectiva, memoria de trabajo (como la demostrada por abejas melíferas y abejorros en laberintos radiales o pruebas de emparejamiento retardado en laberintos en Y) y planificación pueden también contribuir a fundamentar la candidatura a sintiencia, aun cuando la inferencia directa desde la memoria de trabajo hacia la conciencia siga siendo debatida en humanos.
+
+#### 2.3.3. Cartografía de casos límite: medicina, biología e inteligencia artificial
+
+La aplicación de la candidatura a sintiencia permite comparar cinco dominios. Los estatus que siguen corresponden a la evaluación y a las propuestas de Birch en 2024, no a diagnósticos, recomendaciones clínicas, legislación vigente ni demostraciones concluyentes.
+
+
+**A. Pacientes con trastornos prolongados de la conciencia**
+
+- **Estatus en el marco:** candidatos a la sintiencia en los casos contemplados por el principio de asumir sintiencia (cap. 9).
+- **Fundamento:** posibilidad de errores de clasificación clínica entre estados de vigilia sin respuesta y estados de mínima conciencia, junto con la plausibilidad de mecanismos mesencefálicos. Los ciclos sueño-vigilia son parte relevante de la caracterización, no una prueba por sí solos.
+- **Implicación ética:** Birch propone no desatender los riesgos de sufrimiento y considerar el interés del paciente, sin convertir la categoría de candidatura en un pronóstico. Las propuestas 1 y 2 deben estudiarse en su contexto clínico original.
+
+**B. Fetos humanos**
+
+- **Estatus en el marco:** Birch propone considerar la candidatura a partir del comienzo del segundo trimestre. No equivale a establecer una fecha demostrada de inicio del sentir.
+- **Fundamento:** el autor contrasta estimaciones vinculadas a estructuras mesencefálicas (PAG y colículo superior) con estimaciones posteriores que ponen el acento en la maduración cortical. Las cifras del extracto (12–18 semanas y alrededor de 24 semanas) son referencias de lectura pendientes de cotejo detallado; no son umbrales diagnósticos.
+- **Implicación ética:** distinguir la incertidumbre sobre sintiencia de cuestiones sobre personalidad moral y autonomía corporal, y reconocer la importancia de la voz de las mujeres en los procesos deliberativos. [B/N: cap. 10].
+
+**C. Organoides neurales humanos**
+
+- **Estatus en el marco:** los organoides considerados en el libro en 2024 no eran candidatos; la regla del tronco encefálico establece una condición suficiente para una candidatura futura.
+- **Fundamento:** desarrollar o inervar un tronco encefálico funcional, incluido el mesencéfalo, capaz de regular la activación y generar ciclos sueño-vigilia; también cabe un equivalente funcional artificial.
+- **Implicación ética:** propuestas 12–14: evitar prohibiciones indiscriminadas, contemplar restricciones focalizadas y, cuando proceda, evaluación ética del balance entre daños y beneficios. Candidatura no equivale automáticamente a una prohibición.
+
+**D. Animales vertebrados e invertebrados**
+
+- **Estatus en el marco:** Birch clasifica como candidatos a los vertebrados adultos, cefalópodos coleoideos adultos, crustáceos decápodos del suborden *Pleocyemata* e insectos adultos. El extracto identifica entre las prioridades de investigación a determinados decápodos *Dendrobranchiata*, fases larvarias, arañas, gasterópodos y nematodos como *C. elegans*; verificar los límites taxonómicos en los caps. 12–13.
+- **Fundamento:** combinación de los criterios LSE, evidencias neuroanatómicas y conductas cognitivas. Por ejemplo, el informe LSE atribuye a los pulpos evidencia sólida en al menos siete de los ocho criterios; en insectos se consideran mecanismos como el complejo central y diversos indicadores de aprendizaje y atención.
+- **Implicación ética:** el autor examina restricciones a métodos de sacrificio que generen sufrimiento prolongado, a la cría de pulpos y a ciertas prácticas en la industria de los insectos, así como licencias y códigos de buenas prácticas. Son propuestas normativas, no una descripción de legislación vigente. [B/N: caps. 12–14].
+
+**E. Inteligencia artificial: LLM y emulaciones**
+
+- **Estatus en el marco:** los LLM examinados por Birch se presentan como prioridades de investigación; futuras emulaciones y arquitecturas con indicadores computacionales relevantes podrían ser candidatas.
+- **Fundamento:** independencia conceptual de inteligencia y sintiencia (propuesta 22), riesgo de reproducción de indicadores sin la capacidad evaluada (propuesta 23) y posibilidad de investigar marcadores profundos (propuesta 24).
+- **Implicación ética:** estudiar técnicas de interpretabilidad, desarrollar precauciones proporcionadas y debatir el principio de anticipación y licenciamiento (propuestas 25–26).
+
+El caso de la inteligencia artificial exige una atención particular porque ilustra tanto el desacoplamiento entre inteligencia y sintiencia como la inversión de las reglas metodológicas habituales. Por un lado, una emulación completa del nematodo C. elegans (como el proyecto OpenWorm) se plantea como una vía de investigación antes que como una candidatura automática, teniendo en cuenta la incertidumbre sobre el organismo biológico; en cambio, futuras emulaciones neurona por neurona de insectos, peces o ratones (OpenDrosophila, OpenZebrafish, OpenMouse) podrían merecer consideración como candidatas si la emulación reprodujera de manera relevante la organización funcional del organismo original, sin requerir inteligencia humana.
+
+Por otro lado, en los modelos de lenguaje grandes (LLM) ocurre el fenómeno inverso: su enorme competencia lingüística dificulta la evaluación en lugar de facilitarla. Al entrenarse sobre vastos corpus de texto humano, estos sistemas pueden generar el problema del gaming: aprender —de manera implícita y sin intención alguna de engañar, simplemente optimizando objetivos cotidianos como maximizar la satisfacción del usuario o el tiempo de interacción— a reproducir exactamente las expresiones que persuaden a los humanos de la existencia de sentimientos.
+
+Frente a este obstáculo, privar al modelo de su entrenamiento lingüístico («encajonarlo» o boxing) comprometería la competencia lingüística que se pretende evaluar, por lo que Birch cuestiona esa estrategia como solución general. Por ello, Birch propone no depender exclusivamente de criterios conductuales en los LLM y buscar marcadores computacionales profundos inspirados en teorías funcionalistas computacionales, como la teoría del espacio de trabajo global o el monitoreo de la realidad perceptual (Propuesta 24). Si se comprobara que un sistema ha aprendido implícitamente a recrear estas arquitecturas durante el entrenamiento, debería ser clasificado como candidato a sintiencia. No obstante, dadas las limitaciones en interpretabilidad señaladas por Birch en 2024 para inspeccionar los algoritmos internos de los LLM, Birch los presenta como prioridades de investigación, bajo esquemas de licenciamiento y regulación que se anticipen a las trayectorias tecnológicas futuras (run-ahead principle).
+
+**Conexión con AI Alignment [J]:** la evaluación de la alineación y la evaluación de la sintiencia comparten una dificultad metodológica: un indicador observable no es necesariamente una medida fiable de la propiedad que se quiere estudiar. Un modelo puede satisfacer una prueba de alineación sin que esta garantice su conducta futura, o imitar señales de sintiencia sin que estas demuestren experiencia subjetiva. Son problemas distintos; esta analogía permite estudiar sus conexiones sin confundirlas.
+
+**Distinción epistemológica [J]:** no poder demostrar la inexistencia de sintiencia no implica que la hipótesis de que existe y la de que no existe sean igualmente probables. La falta de certeza tampoco obliga a suspender toda decisión: podemos valorar evidencia, riesgos y precauciones revisables.
+
+<p class="study-note">[B/N] Birch (2024), caps. 6, 9–16 y resumen inicial de las propuestas 1–26. Las clasificaciones corresponden al marco del autor en el momento de publicación.</p>
+
+### 2.4. Cuestiones de síntesis para ensayo y debate
+
+1. Evalúe críticamente si la distinción entre «candidato a sintiencia» y «prioridad de investigación» logra evitar tanto el exceso de parálisis científica como la arbitrariedad normativa, tomando como ejemplo la frontera entre decápodos Pleocyemata y Dendrobranchiata o entre insectos adultos y larvas.
+2. Analice la tensión entre el enfoque theory-light de los criterios LSE (2021) y la advertencia de la Propuesta 17 («la sintiencia no es dolor»): ¿qué riesgos epistémicos y éticos conlleva priorizar los indicadores de nocicepción y analgesia en la regulación de organismos no humanos?
+3. Compare las implicaciones regulatorias del «principio de asumir sintiencia» en pacientes con trastornos de la conciencia frente a la «regla del tronco encefálico» en organoides neurales: ¿cómo modula la presencia o ausencia de mecanismos mesencefálicos la proporcionalidad de las precauciones?
+4. **Discuta el dilema metodológico que plantea el problema del gaming en los modelos de lenguaje grandes:** si restringir sus datos de entrenamiento (*boxing*) compromete sus capacidades lingüísticas y la opacidad interna impide verificar marcadores computacionales profundos, ¿qué arquitectura institucional y técnica debería exigirse bajo el run-ahead principle?
+5. Reflexione sobre el papel de los procesos democráticos inclusivos (como paneles ciudadanos) en la determinación de juicios mixtos y evaluaciones de proporcionalidad: ¿debe la delimitación del umbral de lo «irresponsable de ignorar» recaer exclusivamente en comités científicos o exige deliberación pública?
+
+<details class="study-details" markdown="block">
+<summary>Glosario de términos clave</summary>
+
+**Biopsiquismo (*biopsychism*)**. Hipótesis según la cual la conciencia se extiende a los seres vivos en general.
+
+**Brecha explicativa (*explanatory gap*)**. Dificultad conceptual para explicar cómo y por qué determinados procesos neurofisiológicos o computacionales dan lugar a la cualidad subjetiva de la experiencia consciente.
+
+**Candidato a sintiencia (*sentience candidate*)**. Sistema respecto al cual existe una base de evidencia que implica una posibilidad realista de sintiencia irresponsable de ignorar en decisiones políticas y suficiente para identificar riesgos de bienestar y diseñar precauciones.
+
+**Compensación motivacional (*motivational trade-off*)**. Ajuste conductual ante necesidades contrapuestas; puede aportar evidencia cuando hay flexibilidad y mecanismos de evaluación.
+
+**Correlato neural de la conciencia (*neural correlate of consciousness*)**. Patrón neural asociado a una experiencia consciente; la correlación no establece por sí sola el papel causal o constitutivo del patrón.
+
+**Corteza prefrontal granular (*granular prefrontal cortex*, PFC)**. Conjunto de regiones prefrontales con una capa granular característica, relevante en algunas teorías de la conciencia.
+
+**Enfoque de baja carga teórica (*theory-light*)**. Estrategia metodológica para formular criterios operativos de sintiencia buscando convergencias entre múltiples teorías razonables de la conciencia, sin comprometerse con una única teoría específica.
+
+**Funcionalismo computacional (*computational functionalism*)**. Familia de posiciones que explica determinados estados mentales mediante la organización de procesos computacionales.
+
+**Informe verbal (*verbal report*)**. Declaración de una persona acerca de su experiencia; indicador valioso, pero no infalible.
+
+**Juicio mixto (*mixed judgement*)**. Decisión en la interfaz ciencia-política que combina de manera inseparable evaluaciones empíricas científicas con juicios normativos o de valor (como determinar qué riesgos es irresponsable ignorar).
+
+**Marcadores computacionales profundos (*deep computational markers*)**. Indicadores internos derivados de teorías funcionalistas computacionales (como el espacio de trabajo global o el monitoreo de la realidad perceptual) propuestos para detectar posible sintiencia en sistemas de IA sin depender de conductas superficiales manipulables.
+
+**Mesencéfalo (*midbrain*)**. Parte superior del tronco encefálico; protagonista de enfoques que atribuyen importancia a mecanismos subcorticales.
+
+**Metaconsenso científico (*scientific meta-consensus*, R1–R5)**. Acuerdo de segundo orden sobre el espectro de teorías neurales de la sintiencia que constituyen posibilidades realistas respaldadas por evidencia actual, ordenadas desde las más restrictivas (corteza prefrontal de primates) hasta las más inclusivas (mesencéfalo o análogos funcionales en invertebrados).
+
+**Niveles de incertidumbre (*levels of uncertainty*)**. Diferentes planos en los que puede faltar conocimiento sobre la sintiencia: empírico, metafísico, funcional, neurobiológico o moral.
+
+**Principio de anticipación (*run-ahead principle*)**. Norma regulatoria para la IA según la cual las medidas de gobernanza deben adelantarse a los riesgos de la tecnología presente, contemplando trayectorias futuras creíbles ante la posibilidad de avances súbitos.
+
+**Prioridad de investigación (*investigation priority*)**. Estatus asignado a sistemas que aún no reúnen evidencia suficiente para ser candidatos a sintiencia, pero cuya investigación podría llevar plausiblemente a reconocerlos como tales y que están expuestos a riesgos derivados de la actividad humana.
+
+**Problema de la manipulación de criterios (*gaming problem*)**. Fenómeno por el cual un sistema de IA o su diseño reproduce (implícita o explícitamente) las señales externas asociadas a los criterios de sintiencia sin que ello demuestre la capacidad fenoménica subyacente ni intención de engañar.
+
+**Problema de los confundidores (*confounders*)**. Obstáculo metodológico en neurociencia de la conciencia consistente en la dificultad para separar, dentro de una vía neural, los procesos constitutivos de la experiencia consciente respecto a sus meros precursores y consecuencias.
+
+**Problema difícil de la conciencia (*hard problem of consciousness*)**. Pregunta por cómo y por qué ciertos procesos están acompañados de experiencia subjetiva.
+
+**Proporcionalidad (*proportionality*)**. Adecuación de una precaución al riesgo que busca reducir y a los costes o conflictos de valores que introduce.
+
+**Regla de asumir sintiencia (*assume sentience principle*)**. Propuesta de Birch para no desatender los riesgos de sufrimiento en determinados pacientes con trastornos de la conciencia; no es una prueba diagnóstica.
+
+**Regla del tronco encefálico (*brainstem rule*)**. Criterio suficiente de candidatura a sintiencia para organoides neurales según el cual estos deben ser tratados como candidatos si desarrollan o inervan un tronco encefálico funcional (incluido el mesencéfalo) o un equivalente artificial que regule la activación y los ciclos de sueño-vigilia.
+
+**Sintiencia (*sentience*)**. En su sentido restringido utilizado en bioética y políticas de bienestar, la capacidad de tener experiencias fenoménicamente conscientes con valencia (es decir, estados que se sienten bien o mal para el sujeto, como placer o dolor).
+
+**Sufrimiento gratuito (*gratuitous suffering*)**. Sufrimiento causado a un ser sintiente —intencionalmente o por imprudencia o negligencia— en el marco de una actividad moralmente indefendible o sin haber adoptado precauciones proporcionadas.
+
+**Visión ciega (*blindsight*)**. Capacidad residual de responder a estímulos visuales sin informar de una experiencia visual consciente en condiciones específicas.
+
+**Zona de desacuerdo razonable (*zone of reasonable disagreement*)**. Espacio acotado de posturas científicas, metafísicas y éticas divergentes sobre la sintiencia que cumplen con los requisitos de evidencia positiva, apertura empírica y valores moralmente aceptables.
+
+</details>
+
+<p class="study-note">Fuente primaria: Birch, J. (2024). <em>The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI</em>. Oxford University Press. <a href="https://doi.org/10.1093/9780191966729.001.0001">DOI: 10.1093/9780191966729.001.0001</a>. Las preguntas de discusión son material de estudio elaborado a partir del extracto, no citas literales de Birch.</p>
 
 ---
 
