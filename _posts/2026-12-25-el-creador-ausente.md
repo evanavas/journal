@@ -5,7 +5,7 @@ date: 2026-12-25 12:00:00 +0100
 series: "AI Welfare"
 tipo: "Cuaderno de estudio"
 orden: 4
-tags: ["ai welfare,, ética, conciencia sintiencia, incertidumbre y precaución"]
+tags: ["ai welfare,sintiencia,conciencia artificial,incertidumbre moral,filosofía de la mente,principio de precaución,ética de la ia "]
 image: /assets/images/ficha-edge-of-sentience.png
 permalink: /articulos/el-creador-ausente/
 ---
@@ -49,10 +49,10 @@ Comprender los conceptos que permiten estudiar el bienestar de la inteligencia a
 | Revisión de propuestas | [B], resumen inicial, pp. 1–6 |
 
 ---
-# Sintiencia, incertidumbre y precaución
-## 1. Fundamentos: ¿qué significa sentir?
 
-### 1.1. Glosario básico
+## 1. Fundamentos de la sintiencia
+
+### 1.1. Conceptos y definiciones
 
 | Término inglés | Castellano | Definición de estudio |
 |---|---|---|
@@ -75,7 +75,7 @@ La distinción entre sentir, razonar y tener un yo resulta esencial. Un sistema 
 
 **Conexión con IA [J]:** que un LLM componga un poema, afirme que teme ser apagado o se atribuya una identidad no prueba que sienta; pero la evaluación tampoco debe reducirse a una prueba de inteligencia.
 
-### 1.3. Tres interpretaciones de la valencia
+### 1.3. Teorías de la valencia
 
 El extracto [N] distingue tres familias de teorías. Se conservan como mapa de lectura, no como una taxonomía universal ni vinculante.
 
@@ -93,7 +93,7 @@ Las asociaciones que el extracto hace con utilitarismo, kantismo o enfoque de ca
 
 ## 2. Incertidumbre sobre la sintiencia
 
-### 2.1. Tres niveles de incertidumbre
+### 2.1. Niveles de incertidumbre
 
 1. **Empírica o epistemológica:** desconocemos si determinado sistema siente.
 2. **Teórica:** no existe una explicación única aceptada de las condiciones necesarias para sentir.
@@ -101,7 +101,7 @@ Las asociaciones que el extracto hace con utilitarismo, kantismo o enfoque de ca
 
 La ausencia de confirmación no equivale a una demostración de inexistencia, pero tampoco obliga a considerar ambas posibilidades igualmente probables. Las creencias deben ajustarse a la evidencia disponible.
 
-### 2.2. Zona de desacuerdo razonable (R1–R5)
+### 2.2. Desacuerdo científico
 
 Birch propone un mapa de posiciones sobre los requisitos neurales de la sintiencia. El propósito es delimitar alternativas científicamente defendibles, no proclamar que todas sean verdaderas. [B: cap. 6, fig. 6.2]
 
@@ -117,7 +117,7 @@ R1 es la posición relativamente menos inclusiva y R5 la más inclusiva de este 
 
 **Nota de contraste:** el extracto inicial asignaba algunas teorías y autores a categorías distintas de las de la figura original y convertía requisitos en condiciones suficientes. Se ha corregido esa presentación. Para la discusión detallada de Rolls, LeDoux, Eccles, Dehaene, Lau, Lamme, Damasio, Merker, Panksepp, Barron y Klein hay que volver a los capítulos 5–6.
 
-### 2.3. Candidatura a sintiencia y prioridad de investigación
+### 2.3. Candidatura a sintiencia
 
 | Categoría | Para qué sirve |
 |---|---|
@@ -164,7 +164,7 @@ El extracto incluye la idea de paneles ciudadanos y advertencias sobre el predom
 
 ---
 
-## 4. Un puente entre biología e inteligencia artificial
+## 4. De la sintiencia biológica a la artificial
 
 Los organoides son preparaciones celulares tridimensionales que sirven para estudiar propiedades de tejidos u órganos. Los organoides neuronales permiten investigar aspectos del desarrollo y funcionamiento de tejido nervioso.
 
@@ -184,7 +184,7 @@ Como analogía de investigación cabe estudiar las 3R (reemplazo, reducción y r
 
 ---
 
-## 5. AI Welfare — Prepararse para la sintiencia artificial
+## 5. Bienestar de la inteligencia artificial
 
 Este es el núcleo de la lectura para JOURNAL. [B: parte V, caps. 15–17]
 
@@ -241,7 +241,7 @@ Como posibles instrumentos de gobernanza para estudiar, no como obligaciones vig
 
 ---
 
-## 6. Conexión con AI Alignment y el caso EIM-1
+## 6. Conexiones con AI Alignment
 
 Esta sección contiene aplicaciones propias de estudio [J], no análisis de EIM-1 realizado por Birch: su libro es de 2024.
 
@@ -261,7 +261,7 @@ Si hipotéticamente hubiera evidencia más sólida de experiencia subjetiva, ¿c
 
 ---
 
-## 7. Referencias y lecturas para ampliar
+## Referencias bibliográficas
 
 ### Fuente primaria
 
