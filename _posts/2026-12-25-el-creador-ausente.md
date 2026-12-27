@@ -79,6 +79,7 @@ El documento se concibe como un cuaderno abierto y ampliable, en el que se incor
 Este primer bloque desarrolla la diferencia entre experiencia subjetiva, inteligencia y valencia afectiva. El contexto biológico y neurocientífico permite entender por qué evaluar la sintiencia artificial exige algo más que observar la conducta de un sistema.
 
 *Nota documental [N]:* ampliación a partir de la síntesis de NotebookLM aportada al Journal, con revisión editorial y comprobación puntual de la estructura conceptual de Birch. La referencia de cada subapartado es una guía para localizar el pasaje original; los detalles experimentales, cifras y atribuciones todavía requieren cotejo línea por línea. No constituye una traducción del libro.
+{: .study-meta}
 
 ### 1.1. Conceptos y definiciones
 
@@ -136,6 +137,7 @@ Este primer bloque desarrolla la diferencia entre experiencia subjetiva, intelig
 | Reward | Recompensa | Señal matemática utilizada para guiar el aprendizaje por refuerzo; no equivale a placer subjetivo. |
 
 <p class="study-note">[B/N] Birch, 2024, caps. 2, 6, 13, 15–16. Vocabulario de trabajo ampliado; la acepción de cada término puede variar según la teoría.</p>
+{: .study-meta}
 
 El término «sintiencia» (sentience) proviene del latín sentire, que significa literalmente «sentir». En el lenguaje cotidiano y en ciertos contextos técnicos se emplea en ocasiones para designar la mera capacidad de responder a estímulos sensoriales mediante procesos internos adaptativos; sin embargo, esta acepción minimalista resulta inadecuada porque abre una brecha enorme respecto al uso consolidado en bioética, ética animal, derecho animal y ciencia del bienestar animal. Para construir un marco normativo coherente, es necesario precisar qué distingue a la sintiencia de otras dimensiones de la mente humana.
 
@@ -220,6 +222,7 @@ Encerrar o «encajonar» (boxing) a un LLM privándolo de sus datos de entrenami
 El desacoplamiento conceptual alcanza un último matiz relevante para la IA futura: es concebible que un sistema posea conciencia fenoménica sin valencia. Birch examina el experimento mental del «Vulcano filosófico» (emparentado con el caso Phenumb de Peter Carruthers): un ser con percepción consciente de formas, colores y sonidos, pensamiento y memoria episódica, pero cuya experiencia carece por completo de tono bueno o malo. Según la definición estricta, sería técnicamente no sintiente (aunque consciente en sentido amplio). Sin embargo, intuitivamente parece moralmente incorrecto destruir sin motivo a un ser así o relegar sus intereses por debajo de los humanos solo por carecer de valencia. Esto sugiere que, aunque hoy tenga escasa urgencia práctica, un «sentientismo puro» podría requerir una cualificación si en el futuro se desarrollaran inteligencias artificiales conscientes pero desprovistas de valencia. Precisamente por ello resulta indispensable examinar qué es exactamente la valencia y por qué fundamenta la consideración moral.
 
 <p class="study-note">[B/N] Birch, caps. 2, 13, 15–16 y propuestas 22–24. El ejemplo del Vulcano filosófico también se desarrolla en Birch (2022), <a href="https://doi.org/10.1093/pq/pqab072">Materialism and the Moral Status of Animals</a>.</p>
+{: .study-meta}
 
 ### 1.3. Teorías de la valencia
 
