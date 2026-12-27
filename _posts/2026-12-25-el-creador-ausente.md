@@ -1,11 +1,11 @@
 ---
-title: "The Edge of Sentience, de Jonathan Birch"
+title: "Sintiencia, incertidumbre y precaución"
 description: "Cuaderno de estudio basado en The Edge of Sentience, de Jonathan Birch."
 date: 2026-12-25 12:00:00 +0100
 series: "AI Welfare"
 tipo: "Cuaderno de estudio"
 orden: 4
-tags: [AI Welfare,tiempo, simulación, ética, conciencia]
+tags: ["ai welfare,, ética, conciencia sintiencia, incertidumbre y precaución"]
 image: /assets/images/ficha-edge-of-sentience.png
 permalink: /articulos/el-creador-ausente/
 ---
@@ -14,7 +14,7 @@ Inicio: 27 de diciembre de 2026
 Versión: 0.1 · Apuntes ampliables · Revisión parcial de la fuente primaria
 
 
-## 00. Ficha de lectura y metodología
+## Ficha de lectura y metodología
 
 **Obra:** Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press.  
 **DOI:** [10.1093/9780191966729.001.0001](https://doi.org/10.1093/9780191966729.001.0001)  
@@ -50,7 +50,7 @@ Comprender los conceptos que permiten estudiar el bienestar de la inteligencia a
 
 ---
 
-## 01. Fundamentos: ¿qué significa sentir?
+## 1. Fundamentos: ¿qué significa sentir?
 
 ### 1.1. Glosario básico
 
@@ -91,7 +91,7 @@ Las asociaciones que el extracto hace con utilitarismo, kantismo o enfoque de ca
 
 ---
 
-## 02. Incertidumbre sobre la sintiencia
+## 2. Incertidumbre sobre la sintiencia
 
 ### 2.1. Tres niveles de incertidumbre
 
@@ -130,7 +130,7 @@ Birch plantea aplicaciones a animales adultos de distintos grupos, otros organis
 
 ---
 
-## 03. Ética de la precaución y proporcionalidad
+## 3. Ética de la precaución y proporcionalidad
 
 ### 3.1. Dos principios del marco de Birch
 
@@ -164,7 +164,7 @@ El extracto incluye la idea de paneles ciudadanos y advertencias sobre el predom
 
 ---
 
-## 04. Un puente entre biología e inteligencia artificial
+## 4. Un puente entre biología e inteligencia artificial
 
 Los organoides son preparaciones celulares tridimensionales que sirven para estudiar propiedades de tejidos u órganos. Los organoides neuronales permiten investigar aspectos del desarrollo y funcionamiento de tejido nervioso.
 
@@ -184,7 +184,7 @@ Como analogía de investigación cabe estudiar las 3R (reemplazo, reducción y r
 
 ---
 
-## 05. AI Welfare — Prepararse para la sintiencia artificial
+## 5. AI Welfare — Prepararse para la sintiencia artificial
 
 Este es el núcleo de la lectura para JOURNAL. [B: parte V, caps. 15–17]
 
@@ -241,7 +241,7 @@ Como posibles instrumentos de gobernanza para estudiar, no como obligaciones vig
 
 ---
 
-## 06. Conexión con AI Alignment y el caso EIM-1
+## 6. Conexión con AI Alignment y el caso EIM-1
 
 Esta sección contiene aplicaciones propias de estudio [J], no análisis de EIM-1 realizado por Birch: su libro es de 2024.
 
@@ -261,7 +261,7 @@ Si hipotéticamente hubiera evidencia más sólida de experiencia subjetiva, ¿c
 
 ---
 
-## 07. Referencias y lecturas para ampliar
+## 7. Referencias y lecturas para ampliar
 
 ### Fuente primaria
 
