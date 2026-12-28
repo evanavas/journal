@@ -4,7 +4,7 @@ title: "¿Es necesario sentir para hacer sentir?"
 date: 2026-12-28
 description: "Empatía artificial, soledad y vínculos humanos: lo que revela la investigación sobre el valor emocional de conversar con una máquina."
 series: "Filosofía y Sociedad"
-type: "Revisión narrativa"
+tipo: "Revisión narrativa"
 permalink: /es-necesario-sentir-para-hacer-sentir/
 tags:
   - empatía artificial
